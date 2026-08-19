@@ -1,0 +1,4406 @@
+{
+ "entries": [
+  {
+   "i": 0,
+   "text": "Happy settling! Learn how to play in the rulebook. List of commands: /help",
+   "shape": "Happy settling! Learn how to play in the rulebook . List of commands: /help",
+   "colors": []
+  },
+  {
+   "i": 1,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 2,
+   "text": "Silva placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Silva placed a Road",
+   "shape": "{PLAYER} placed a Road {road_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 4,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 5,
+   "text": "Pettit placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_green.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Pettit placed a Road",
+   "shape": "{PLAYER} placed a Road {road_green.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 7,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 8,
+   "text": "Skle placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_orange.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Skle placed a Road",
+   "shape": "{PLAYER} placed a Road {road_orange.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 10,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 11,
+   "text": "Hump placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_blue.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Hump placed a Road",
+   "shape": "{PLAYER} placed a Road {road_blue.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 13,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 14,
+   "text": "Hump placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_blue.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Hump received starting resources",
+   "shape": "{PLAYER} received starting resources {card_ore.svg} {card_ore.svg} {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Hump placed a Road",
+   "shape": "{PLAYER} placed a Road {road_blue.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 17,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 18,
+   "text": "Skle placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_orange.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Skle received starting resources",
+   "shape": "{PLAYER} received starting resources {card_brick.svg} {card_grain.svg} {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 20,
+   "text": "Skle placed a Road",
+   "shape": "{PLAYER} placed a Road {road_orange.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 21,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 22,
+   "text": "Pettit placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_green.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Pettit received starting resources",
+   "shape": "{PLAYER} received starting resources {card_lumber.svg} {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Pettit placed a Road",
+   "shape": "{PLAYER} placed a Road {road_green.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 25,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 26,
+   "text": "Silva placed a Settlement",
+   "shape": "{PLAYER} placed a Settlement {settlement_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Silva received starting resources",
+   "shape": "{PLAYER} received starting resources {card_wool.svg} {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Silva placed a Road",
+   "shape": "{PLAYER} placed a Road {road_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 29,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 30,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 33,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 34,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 35,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 36,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 37,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 38,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 39,
+   "text": "Pettit gave and got from Skle",
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 40,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 41,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_6.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 42,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 43,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 44,
+   "text": "Skle wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 45,
+   "text": "Skle wants to give for",
+   "shape": "{PLAYER} wants to give {card_wool.svg} {card_wool.svg} {card_wool.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 46,
+   "text": "Skle gave and got from Hump",
+   "shape": "{PLAYER} gave {card_wool.svg} {card_wool.svg} {card_wool.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 107, 46)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 47,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 48,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 49,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 50,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 51,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 52,
+   "text": "Hump gave and got from Skle",
+   "shape": "{PLAYER} gave {card_ore.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 53,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 54,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_5.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 55,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 56,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 57,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 58,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 59,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 60,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 61,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 62,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_ore.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 63,
+   "text": "Pettit gave and got from Skle",
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_ore.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 64,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 65,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 66,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 67,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 68,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 69,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 70,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 71,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 72,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 73,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 74,
+   "text": "Hump bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 75,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 76,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 77,
+   "text": "Silva moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_4.svg} {generated_tile_brick.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 78,
+   "text": "Silva stole from Pettit",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 68, 73)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 79,
+   "text": "Silva gave bank and took",
+   "shape": "{PLAYER} gave bank {card_wool.svg} {card_wool.svg} {card_wool.svg} {card_wool.svg} and took {card_brick.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 80,
+   "text": "Silva wants to give for",
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 81,
+   "text": "Silva gave and got from Skle",
+   "shape": "{PLAYER} gave {card_wool.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 68, 73)",
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 82,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 83,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 84,
+   "text": "Pettit moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 85,
+   "text": "Pettit stole from Hump",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 86,
+   "text": "Pettit bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 87,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_lumber.svg} for {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 88,
+   "text": "Pettit gave and got from Skle",
+   "shape": "{PLAYER} gave {card_lumber.svg} and got {card_wool.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 89,
+   "text": "Pettit built a Road",
+   "shape": "{PLAYER} built a Road {road_green.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 90,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 91,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_5.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 92,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 93,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 94,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 95,
+   "text": "Skle built a Road",
+   "shape": "{PLAYER} built a Road {road_orange.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 96,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 97,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 98,
+   "text": "is blocked by the Robber. No resources produced",
+   "shape": "{prob_6.svg} {generated_tile_lumber.svg} is blocked by the Robber. No resources produced",
+   "colors": []
+  },
+  {
+   "i": 99,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 100,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 101,
+   "text": "Hump gave and got from Pettit",
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 102,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 103,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 104,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 105,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 106,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 107,
+   "text": "Silva bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 108,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 109,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_2.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 110,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 111,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 112,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 113,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 114,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_6.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 115,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 116,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 117,
+   "text": "Skle gave bank and took",
+   "shape": "{PLAYER} gave bank {card_brick.svg} {card_brick.svg} {card_brick.svg} {card_brick.svg} and took {card_lumber.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 118,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 119,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 120,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 121,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 122,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 123,
+   "text": "Hump bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 124,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 125,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_6.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 126,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 127,
+   "text": "Silva built a Road",
+   "shape": "{PLAYER} built a Road {road_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 128,
+   "text": "Silva used Monopoly",
+   "shape": "{PLAYER} used",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 129,
+   "text": "Silva stole 5",
+   "shape": "{PLAYER} stole # {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 130,
+   "text": "Silva built a Road",
+   "shape": "{PLAYER} built a Road {road_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 131,
+   "text": "Silva gave bank and took",
+   "shape": "{PLAYER} gave bank {card_wool.svg} {card_wool.svg} {card_wool.svg} {card_wool.svg} and took {card_ore.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 132,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 133,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 134,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 135,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 136,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 137,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 138,
+   "text": "Pettit gave and got from Silva",
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_wool.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 139,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 140,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_6.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 141,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 142,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 143,
+   "text": "Hump used Knight",
+   "shape": "{PLAYER} used",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 144,
+   "text": "Hump moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_9.svg} {generated_tile_lumber.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 145,
+   "text": "Hump stole from Pettit",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 146,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 147,
+   "text": "is blocked by the Robber. No resources produced",
+   "shape": "{prob_9.svg} {generated_tile_lumber.svg} is blocked by the Robber. No resources produced",
+   "colors": []
+  },
+  {
+   "i": 148,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 149,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 150,
+   "text": "Hump gave and got from Pettit",
+   "shape": "{PLAYER} gave {card_ore.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 151,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 152,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_2.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 153,
+   "text": "Silva moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_4.svg} {generated_tile_brick.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 154,
+   "text": "Silva stole from Hump",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 68, 73)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 155,
+   "text": "Silva wants to give for",
+   "shape": "{PLAYER} wants to give {card_grain.svg} for {card_lumber.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 156,
+   "text": "Silva gave and got from Skle",
+   "shape": "{PLAYER} gave {card_grain.svg} and got {card_lumber.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 68, 73)",
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 157,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 158,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_6.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 159,
+   "text": "Pettit moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 160,
+   "text": "Pettit stole from Hump",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 161,
+   "text": "Pettit built a Settlement (+1 VP)",
+   "shape": "{PLAYER} built a Settlement {settlement_green.svg} ( +# VP )",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 162,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 163,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 164,
+   "text": "Skle moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_brick.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 165,
+   "text": "You stole from Pettit",
+   "shape": "You stole {card_ore.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 166,
+   "text": "Skle bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 167,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 168,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_5.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 169,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 170,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 171,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_wool.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 172,
+   "text": "Hump gave and got from Silva",
+   "shape": "{PLAYER} gave {card_ore.svg} and got {card_wool.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 173,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 174,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_2.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 175,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 176,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 177,
+   "text": "Silva built a Road",
+   "shape": "{PLAYER} built a Road {road_red.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 178,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 179,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 180,
+   "text": "is blocked by the Robber. No resources produced",
+   "shape": "{prob_6.svg} {generated_tile_brick.svg} is blocked by the Robber. No resources produced",
+   "colors": []
+  },
+  {
+   "i": 181,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 182,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 183,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 184,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 185,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 186,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_grain.svg} {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 187,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 188,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 189,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 190,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 191,
+   "text": "Hump bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 192,
+   "text": "Hump built a Road",
+   "shape": "{PLAYER} built a Road {road_blue.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 193,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 194,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_2.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 195,
+   "text": "is blocked by the Robber. No resources produced",
+   "shape": "{prob_6.svg} {generated_tile_brick.svg} is blocked by the Robber. No resources produced",
+   "colors": []
+  },
+  {
+   "i": 196,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 197,
+   "text": "Silva wants to give for",
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 198,
+   "text": "Silva gave and got from Pettit",
+   "shape": "{PLAYER} gave {card_ore.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 68, 73)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 199,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 200,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 201,
+   "text": "Pettit moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 202,
+   "text": "Pettit stole from Hump",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 203,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 204,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 205,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_6.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 206,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 207,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 208,
+   "text": "Hump used Knight",
+   "shape": "{PLAYER} used",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 209,
+   "text": "Hump moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_brick.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 210,
+   "text": "Hump stole from Pettit",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 211,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_2.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 212,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 213,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 214,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 215,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_wool.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 216,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 217,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 218,
+   "text": "is blocked by the Robber. No resources produced",
+   "shape": "{prob_6.svg} {generated_tile_brick.svg} is blocked by the Robber. No resources produced",
+   "colors": []
+  },
+  {
+   "i": 219,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 220,
+   "text": "Silva wants to give for",
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_ore.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 221,
+   "text": "Silva gave and got from Hump",
+   "shape": "{PLAYER} gave {card_wool.svg} and got {card_ore.svg} from {PLAYER}",
+   "colors": [
+    "rgb(207, 68, 73)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 222,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 223,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_5.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 224,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 225,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 226,
+   "text": "Pettit bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 227,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 228,
+   "text": "Pettit gave and got from Hump",
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_grain.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 229,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 230,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_2.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 231,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 232,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 233,
+   "text": "Skle is inactive and was kicked.",
+   "shape": "{PLAYER} is inactive and was kicked.",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 234,
+   "text": "Skle has disconnected. A bot will take over next turn unless Skle reconnects.",
+   "shape": "Skle has disconnected. A bot will take over next turn unless Skle reconnects.",
+   "colors": []
+  },
+  {
+   "i": 235,
+   "text": "Skle has reconnected",
+   "shape": "{PLAYER} has reconnected",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 236,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 237,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_5.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 238,
+   "text": "is blocked by the Robber. No resources produced",
+   "shape": "{prob_6.svg} {generated_tile_brick.svg} is blocked by the Robber. No resources produced",
+   "colors": []
+  },
+  {
+   "i": 239,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 240,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 241,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 242,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_5.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 243,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 244,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 245,
+   "text": "Silva bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 246,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 247,
+   "text": "Pettit used Knight",
+   "shape": "{PLAYER} used",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 248,
+   "text": "Pettit moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 249,
+   "text": "Pettit stole from Hump",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 250,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 251,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 252,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 253,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_ore.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 254,
+   "text": "Pettit gave and got from Silva",
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_ore.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 255,
+   "text": "Pettit bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 256,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 257,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 258,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 259,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 260,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 261,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 262,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 263,
+   "text": "Skle discarded",
+   "shape": "{PLAYER} discarded {card_grain.svg} {card_grain.svg} {card_wool.svg} {card_wool.svg} {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 264,
+   "text": "Hump moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_brick.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 265,
+   "text": "Hump stole from Pettit",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(40, 95, 189)",
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 266,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 267,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_wool.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 268,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 269,
+   "text": "Silva rolled",
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_1.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 270,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 271,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 272,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 273,
+   "text": "Silva built a Settlement (+1 VP)",
+   "shape": "{PLAYER} built a Settlement {settlement_red.svg} ( +# VP )",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 274,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 275,
+   "text": "Pettit used Knight",
+   "shape": "{PLAYER} used",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 276,
+   "text": "Pettit moved Robber to",
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_11.svg} {generated_tile_lumber.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 277,
+   "text": "Pettit stole from Silva",
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 278,
+   "text": "Pettit rolled",
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 279,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 280,
+   "text": "Hump got",
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 281,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_grain.svg} {card_grain.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 282,
+   "text": "Pettit wants to give for",
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_ore.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 283,
+   "text": "Pettit gave and got from Hump",
+   "shape": "{PLAYER} gave {card_wool.svg} and got {card_ore.svg} from {PLAYER}",
+   "colors": [
+    "rgb(34, 129, 3)",
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 284,
+   "text": "Pettit bought",
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 285,
+   "text": "Pettit built a Road",
+   "shape": "{PLAYER} built a Road {road_green.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 286,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 287,
+   "text": "Skle rolled",
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_4.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 288,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 289,
+   "text": "Pettit got",
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "colors": [
+    "rgb(34, 129, 3)"
+   ]
+  },
+  {
+   "i": 290,
+   "text": "Skle used Year of Plenty",
+   "shape": "{PLAYER} used",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 291,
+   "text": "Skle took from bank",
+   "shape": "{PLAYER} took from bank {card_ore.svg} {card_grain.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 292,
+   "text": "",
+   "shape": "{hr}",
+   "colors": []
+  },
+  {
+   "i": 293,
+   "text": "Hump rolled",
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_3.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  },
+  {
+   "i": 294,
+   "text": "Skle got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 107, 46)"
+   ]
+  },
+  {
+   "i": 295,
+   "text": "Silva got",
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "colors": [
+    "rgb(207, 68, 73)"
+   ]
+  },
+  {
+   "i": 296,
+   "text": "Hump wants to give for",
+   "shape": "{PLAYER} wants to give {card_lumber.svg} for {card_grain.svg}",
+   "colors": [
+    "rgb(40, 95, 189)"
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "shape": "Happy settling! Learn how to play in the rulebook . List of commands: /help",
+   "count": 1,
+   "html": "Happy settling! Learn how to play in the <a href=\"#open-rulebook\">rulebook</a>. <br>List of commands: /help",
+   "imgs": []
+  },
+  {
+   "shape": "{hr}",
+   "count": 52,
+   "html": "<hr>",
+   "imgs": []
+  },
+  {
+   "shape": "{PLAYER} placed a Settlement {settlement_red.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> placed a Settlement <img src=\"https://cdn.colonist.io/dist/assets/settlement_red.svg\" alt=\"settlement\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "settlement_red.svg",
+     "alt": "settlement",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Road {road_red.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> placed a Road <img src=\"https://cdn.colonist.io/dist/assets/road_red.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "road_red.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Settlement {settlement_green.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> placed a Settlement <img src=\"https://cdn.colonist.io/dist/assets/settlement_green.svg\" alt=\"settlement\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "settlement_green.svg",
+     "alt": "settlement",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Road {road_green.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> placed a Road <img src=\"https://cdn.colonist.io/dist/assets/road_green.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "road_green.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Settlement {settlement_orange.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> placed a Settlement <img src=\"https://cdn.colonist.io/dist/assets/settlement_orange.svg\" alt=\"settlement\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "settlement_orange.svg",
+     "alt": "settlement",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Road {road_orange.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> placed a Road <img src=\"https://cdn.colonist.io/dist/assets/road_orange.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "road_orange.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Settlement {settlement_blue.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> placed a Settlement <img src=\"https://cdn.colonist.io/dist/assets/settlement_blue.svg\" alt=\"settlement\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "settlement_blue.svg",
+     "alt": "settlement",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} placed a Road {road_blue.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> placed a Road <img src=\"https://cdn.colonist.io/dist/assets/road_blue.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "road_blue.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} received starting resources {card_ore.svg} {card_ore.svg} {card_grain.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> received starting resources <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} received starting resources {card_brick.svg} {card_grain.svg} {card_wool.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> received starting resources <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} received starting resources {card_lumber.svg} {card_brick.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> received starting resources <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} received starting resources {card_wool.svg} {card_wool.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> received starting resources <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_1.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} got {card_wool.svg}",
+   "count": 26,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> got <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_4.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} got {card_brick.svg}",
+   "count": 17,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> got <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_grain.svg}",
+   "count": 5,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_grain.svg} from {PLAYER}",
+   "count": 3,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_6.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_wool.svg} {card_wool.svg} {card_wool.svg} for {card_grain.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_wool.svg} {card_wool.svg} {card_wool.svg} and got {card_grain.svg} from {PLAYER}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span>",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_3.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_grain.svg}",
+   "count": 4,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_ore.svg} and got {card_grain.svg} from {PLAYER}",
+   "count": 3,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_5.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_1.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} got {card_grain.svg}",
+   "count": 12,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> got <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} got {card_ore.svg}",
+   "count": 10,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> got <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_ore.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_ore.svg} from {PLAYER}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_3.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} got {card_lumber.svg}",
+   "count": 10,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> got <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_4.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_grain.svg}",
+   "count": 3,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} bought {card_devcardback.svg}",
+   "count": 10,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> bought <img src=\"https://cdn.colonist.io/dist/assets/card_devcardback.svg\" alt=\"Development Card\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_devcardback.svg",
+     "alt": "Development Card",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_4.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_4.svg} {generated_tile_brick.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> moved Robber <img src=\"https://cdn.colonist.io/dist/assets/icon_robber.svg\" alt=\"robber\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> to  <img src=\"https://cdn.colonist.io/dist/assets/prob_4.svg\" alt=\"prob_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_brick.svg\" alt=\"brick tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "icon_robber.svg",
+     "alt": "robber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "prob_4.svg",
+     "alt": "prob_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_brick.svg",
+     "alt": "brick tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} stole {card_rescardback.svg} from {PLAYER}",
+   "count": 10,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> stole <img src=\"https://cdn.colonist.io/dist/assets/card_rescardback.svg\" alt=\"Resource Card\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_rescardback.svg",
+     "alt": "Resource Card",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave bank {card_wool.svg} {card_wool.svg} {card_wool.svg} {card_wool.svg} and took {card_brick.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> gave bank <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and took <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_wool.svg} and got {card_grain.svg} from {PLAYER}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_1.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_lumber.svg}",
+   "count": 4,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> moved Robber <img src=\"https://cdn.colonist.io/dist/assets/icon_robber.svg\" alt=\"robber\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> to  <img src=\"https://cdn.colonist.io/dist/assets/prob_6.svg\" alt=\"prob_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_lumber.svg\" alt=\"lumber tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "icon_robber.svg",
+     "alt": "robber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "prob_6.svg",
+     "alt": "prob_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_lumber.svg",
+     "alt": "lumber tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_lumber.svg} for {card_wool.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_lumber.svg} and got {card_wool.svg} from {PLAYER}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} built a Road {road_green.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> built a Road <img src=\"https://cdn.colonist.io/dist/assets/road_green.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "road_green.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_5.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} built a Road {road_orange.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> built a Road <img src=\"https://cdn.colonist.io/dist/assets/road_orange.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "road_orange.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_1.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{prob_6.svg} {generated_tile_lumber.svg} is blocked by the Robber. No resources produced",
+   "count": 1,
+   "html": " <img src=\"https://cdn.colonist.io/dist/assets/prob_6.svg\" alt=\"prob_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_lumber.svg\" alt=\"lumber tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\"> is blocked by the Robber. No resources produced",
+   "imgs": [
+    {
+     "f": "prob_6.svg",
+     "alt": "prob_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_lumber.svg",
+     "alt": "lumber tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_3.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_2.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_6.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave bank {card_brick.svg} {card_brick.svg} {card_brick.svg} {card_brick.svg} and took {card_lumber.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> gave bank <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and took <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_3.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_6.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} built a Road {road_red.svg}",
+   "count": 3,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> built a Road <img src=\"https://cdn.colonist.io/dist/assets/road_red.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "road_red.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} used",
+   "count": 6,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> used ",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_monopoly.svg",
+     "alt": "Monopoly",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} stole # {card_wool.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> stole 5 <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave bank {card_wool.svg} {card_wool.svg} {card_wool.svg} {card_wool.svg} and took {card_ore.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> gave bank <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and took <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_4.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_brick.svg} for {card_wool.svg}",
+   "count": 3,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_brick.svg} and got {card_wool.svg} from {PLAYER}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_brick.svg\" alt=\"Brick\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_brick.svg",
+     "alt": "Brick",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_6.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_9.svg} {generated_tile_lumber.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> moved Robber <img src=\"https://cdn.colonist.io/dist/assets/icon_robber.svg\" alt=\"robber\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> to  <img src=\"https://cdn.colonist.io/dist/assets/prob_9.svg\" alt=\"prob_9\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_lumber.svg\" alt=\"lumber tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "icon_robber.svg",
+     "alt": "robber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "prob_9.svg",
+     "alt": "prob_9",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_lumber.svg",
+     "alt": "lumber tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_4.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{prob_9.svg} {generated_tile_lumber.svg} is blocked by the Robber. No resources produced",
+   "count": 1,
+   "html": " <img src=\"https://cdn.colonist.io/dist/assets/prob_9.svg\" alt=\"prob_9\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_lumber.svg\" alt=\"lumber tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\"> is blocked by the Robber. No resources produced",
+   "imgs": [
+    {
+     "f": "prob_9.svg",
+     "alt": "prob_9",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_lumber.svg",
+     "alt": "lumber tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_2.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_grain.svg} for {card_lumber.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_grain.svg} and got {card_lumber.svg} from {PLAYER}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_6.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} built a Settlement {settlement_green.svg} ( +# VP )",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> built a Settlement <img src=\"https://cdn.colonist.io/dist/assets/settlement_green.svg\" alt=\"settlement\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> (<span class=\"vp-text\">+1 VP</span>)",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "settlement_green.svg",
+     "alt": "settlement",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_3.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_6.svg} {generated_tile_brick.svg}",
+   "count": 3,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> moved Robber <img src=\"https://cdn.colonist.io/dist/assets/icon_robber.svg\" alt=\"robber\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> to  <img src=\"https://cdn.colonist.io/dist/assets/prob_6.svg\" alt=\"prob_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_brick.svg\" alt=\"brick tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "icon_robber.svg",
+     "alt": "robber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "prob_6.svg",
+     "alt": "prob_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_brick.svg",
+     "alt": "brick tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "You stole {card_ore.svg} from {PLAYER}",
+   "count": 1,
+   "html": "You stole <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span>",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_5.svg} {dice_5.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_ore.svg} for {card_wool.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_ore.svg} and got {card_wool.svg} from {PLAYER}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_2.svg} {dice_2.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_3.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{prob_6.svg} {generated_tile_brick.svg} is blocked by the Robber. No resources produced",
+   "count": 4,
+   "html": " <img src=\"https://cdn.colonist.io/dist/assets/prob_6.svg\" alt=\"prob_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_brick.svg\" alt=\"brick tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\"> is blocked by the Robber. No resources produced",
+   "imgs": [
+    {
+     "f": "prob_6.svg",
+     "alt": "prob_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_brick.svg",
+     "alt": "brick tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} got {card_grain.svg} {card_grain.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> got <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} built a Road {road_blue.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> built a Road <img src=\"https://cdn.colonist.io/dist/assets/road_blue.svg\" alt=\"road\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "road_blue.svg",
+     "alt": "road",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_4.svg} {dice_2.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_4.svg\" alt=\"dice_4\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_4.svg",
+     "alt": "dice_4",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_2.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_wool.svg} for {card_ore.svg}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} gave {card_wool.svg} and got {card_ore.svg} from {PLAYER}",
+   "count": 2,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> gave <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> and got <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> from <span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span>",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_5.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_6.svg} {dice_2.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_6.svg\" alt=\"dice_6\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_2.svg\" alt=\"dice_2\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "dice_6.svg",
+     "alt": "dice_6",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_2.svg",
+     "alt": "dice_2",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} is inactive and was kicked.",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> is inactive and was kicked.",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    }
+   ]
+  },
+  {
+   "shape": "Skle has disconnected. A bot will take over next turn unless Skle reconnects.",
+   "count": 1,
+   "html": "Skle has disconnected. A bot will take over next turn unless Skle reconnects.",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} has reconnected",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> has reconnected",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_1.svg} {dice_5.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_5.svg\" alt=\"dice_5\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_5.svg",
+     "alt": "dice_5",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} rolled {dice_3.svg} {dice_1.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> rolled <img src=\"https://cdn.colonist.io/dist/assets/dice_3.svg\" alt=\"dice_3\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/dice_1.svg\" alt=\"dice_1\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "dice_3.svg",
+     "alt": "dice_3",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "dice_1.svg",
+     "alt": "dice_1",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} discarded {card_grain.svg} {card_grain.svg} {card_wool.svg} {card_wool.svg} {card_wool.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> discarded <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_wool.svg\" alt=\"Wool\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_wool.svg",
+     "alt": "Wool",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} built a Settlement {settlement_red.svg} ( +# VP )",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF4449\">Silva</span> built a Settlement <img src=\"https://cdn.colonist.io/dist/assets/settlement_red.svg\" alt=\"settlement\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> (<span class=\"vp-text\">+1 VP</span>)",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "settlement_red.svg",
+     "alt": "settlement",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} moved Robber {icon_robber.svg} to {prob_11.svg} {generated_tile_lumber.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#228103\">Pettit</span> moved Robber <img src=\"https://cdn.colonist.io/dist/assets/icon_robber.svg\" alt=\"robber\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> to  <img src=\"https://cdn.colonist.io/dist/assets/prob_11.svg\" alt=\"prob_11\" height=\"20\" width=\"20\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/generated_tile_lumber.svg\" alt=\"lumber tile\" height=\"20\" width=\"17.299999999999997\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "icon_robber.svg",
+     "alt": "robber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "prob_11.svg",
+     "alt": "prob_11",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "generated_tile_lumber.svg",
+     "alt": "lumber tile",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} took from bank {card_ore.svg} {card_grain.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#CF6B2E\">Skle</span> took from bank <img src=\"https://cdn.colonist.io/dist/assets/card_ore.svg\" alt=\"Ore\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_player_loggedin.svg",
+     "alt": "Player avatar",
+     "cls": "avatarImage-JNCoQelY"
+    },
+    {
+     "f": "card_ore.svg",
+     "alt": "Ore",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  },
+  {
+   "shape": "{PLAYER} wants to give {card_lumber.svg} for {card_grain.svg}",
+   "count": 1,
+   "html": "<span style=\"font-weight:600;word-break:break-all;color:#285FBD\">Hump</span> wants to give <img src=\"https://cdn.colonist.io/dist/assets/card_lumber.svg\" alt=\"Lumber\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\"> for <img src=\"https://cdn.colonist.io/dist/assets/card_grain.svg\" alt=\"Grain\" height=\"20\" width=\"14.25\" class=\"lobbyChatTextIcon\">",
+   "imgs": [
+    {
+     "f": "icon_bot.svg",
+     "alt": "bot",
+     "cls": "avatarImage-JNCoQelY undefined"
+    },
+    {
+     "f": "card_lumber.svg",
+     "alt": "Lumber",
+     "cls": "lobbyChatTextIcon"
+    },
+    {
+     "f": "card_grain.svg",
+     "alt": "Grain",
+     "cls": "lobbyChatTextIcon"
+    }
+   ]
+  }
+ ]
+}

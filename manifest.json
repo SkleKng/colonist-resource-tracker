@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Colonist Resource Tracker",
+  "version": "0.1.0",
+  "description": "Tracks every player's resource hand from the visible game log on colonist.io. Reads only what the page already shows you.",
+  "content_scripts": [
+    {
+      "matches": ["*://colonist.io/*"],
+      "js": [
+        "src/parse.js",
+        "src/belief.js",
+        "src/ingest.js",
+        "src/panel.js",
+        "src/insights.js",
+        "src/overlay.js",
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
