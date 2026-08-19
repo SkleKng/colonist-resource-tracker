@@ -1,126 +1,121 @@
 # colonist-resource-tracker
 
-A Chrome extension that watches the [colonist.io](https://colonist.io) game log
-and maintains an **exact belief state** over every player's hand — not a guess,
-a provable set of possible worlds with probability mass.
+**How much of a hidden-information game's state is recoverable from its
+public log alone?**
 
-It reads only what the page already renders to you: the public game log and the
-public sidebar. No WebSocket interception, no debugger APIs, no internal
-endpoints. Everything it knows, you could know with a notepad and infinite
-patience.
+This project answers that question for Catan, empirically, by maintaining
+the *exact posterior* over every player's hidden hand — a distribution over
+complete card assignments, not a heuristic estimate — using nothing but the
+public game log and sidebar that [colonist.io](https://colonist.io) already
+renders to every player. The instrument is a Chrome extension; the work is
+the inference.
 
-Vanilla JS, Manifest V3, zero dependencies, no build step.
+Vanilla JS, zero dependencies, no build step. No WebSocket interception, no
+debugger APIs — everything it knows, you could know with a notepad and
+infinite patience.
 
-## What it shows
+## Results
 
-**Resources view** — for each player and resource: the exact count when it's
-provable, otherwise the expected value, the min–max range, and P(holds ≥ 1).
-Proven values render differently from estimates, because they're different
-kinds of knowledge.
+Full analysis with figures: **[docs/analysis.md](docs/analysis.md)**
+(regenerated end-to-end by `npm run analyze`). Highlights:
 
-**Insights view** (⬦ toggle) — derived predicates, each one sum over the world
-set:
+- **Most of Catan's hidden state is not actually hidden.** Across 8,000
+  per-turn snapshots of simulated games, **81.7% of player-resource counts
+  are provably exact** at any given time, **69.6% of hands are fully
+  determined**, and residual uncertainty about the complete assignment
+  averages **0.99 bits** — less than two binary questions from perfect
+  information. In a captured 542-entry game against real humans, 72.9% of
+  cells were provably exact on average and the game ended with 3 possible
+  worlds.
+- **Exact inference is effectively free.** The belief is a flat
+  `Map<world, mass>` with merging; peak world count over 400 simulated
+  games: p50=8, p99=99, max=273. Nothing is sampled or approximated.
+- **The ablation contradicted this project's own intuitions.** The itemized
+  log is the dominant information channel: totals-based constraints
+  (sidebar hand counts, discard arithmetic) turn out to carry *no
+  information* in ordinary base-game play — hand sizes are derivable from
+  the log — and their real value is error detection. Monopoly's announced
+  count only matters when the monopolized resource is itself uncertain: in
+  the real game, one Monopoly collapsed the belief from 2.27 to 0.84 bits
+  and the other recovered exactly nothing.
+- **Calibration by construction.** The system has no tunable parameters —
+  deduction plus one exact stochastic rule (a stolen card is a uniform draw
+  from the victim's hand). Its probabilities must therefore be calibrated,
+  which turns calibration testing into a *bug detector*: reliability
+  diagrams over 400 rule-exact games sit on the diagonal.
 
-- **VP** — public victory points plus the expected hidden VP dev cards
-- **Rd / St / Ct / Dv** — probability they can afford each build right now
-- **4:1** — probability they hold 4+ of one resource (bank-trade capable)
-- **K** — probability they hold an unplayed Knight (robber threat)
-- **7!** — probability they'd discard on a 7
+## Method
 
-Hover anything for a plain-language explanation.
+Almost everything in colonist's log is fully observed — gains, builds,
+trades, and discards are itemized. The single intentionally hidden transfer
+is `X stole [cardback] from Y`. Each steal branches every world by the
+victim's hand composition *in that world* (weighted by the actual game
+rule); worlds then die to hard constraints:
 
-## Install
+1. **Monopoly announcements** pin the global count of a resource.
+2. **Affordability** — every build, purchase, and trade must be payable in
+   a surviving world; retroactively kills impossible steal branches.
+3. **Sidebar card totals** — every world must match the exact hand sizes
+   the UI displays.
+4. **Discard arithmetic** — discarding k cards proves the hand was 2k or
+   2k+1.
+5. **Trade offers** — you can only offer cards you hold (give side only;
+   the ask side is a wish, not evidence).
 
-1. `chrome://extensions` → enable **Developer mode**
-2. **Load unpacked** → select this directory
-3. Open a colonist.io game. The panel finds your seat automatically from the
-   sidebar; drag it wherever you like (position persists).
-
-## How it works
+Colliding worlds merge by summing mass, so steal-order permutations
+collapse. Player *choices* (what they didn't build, what they ask for) have
+policy-dependent likelihoods, so they are deliberately modeled by
+consistency alone — soft behavioral evidence never prunes. The dev-card
+deck gets the same treatment in a second world set (buys branch over the
+known 25-card deck, revealed plays prune), which yields hidden-VP
+probabilities as pure deduction.
 
 ```
-src/ingest.js   virtual-scroller observer, data-index watermark, gap recovery
-src/parse.js    DOM token stream -> typed events (the empirical log grammar)
+src/parse.js    DOM token stream -> typed events (empirical log grammar)
 src/belief.js   Map<worldKey, mass> over complete hand assignments
 src/insights.js dev-card deck belief (hidden VP) + public VP tracking
+src/ingest.js   virtual-scroller observer, data-index watermark, recovery
 src/panel.js    sidebar reader: card counts, colors, self detection
 src/overlay.js  the HUD (shadow DOM, uses the game's own card art)
 src/content.js  glue; on contradiction it resyncs from the log, never guesses
+analysis/run.js regenerates docs/analysis.md and every figure from scratch
 ```
 
-The core idea: almost everything in Catan's log is **fully observed** — gains,
-builds, trades, and discards are itemized. The only true unknown is
-`X stole [cardback] from Y`. Each steal branches every world by the victim's
-hand composition *in that world*, weighted by the actual game rule (the stolen
-card is a uniform draw). Worlds then die to hard constraints:
+On any contradiction the tracker rebuilds itself from the full log rather
+than showing wrong numbers — wrong-but-confident is the one unforgivable
+failure mode for a tool like this. The DOM itself fought back harder than
+the math did; the field notes are in
+[docs/dom-notes.md](docs/dom-notes.md).
 
-1. **Monopoly announcements** pin the global count of a resource. The
-   strongest prune in the game.
-2. **Affordability** — every build, purchase, and trade must be payable in a
-   surviving world. Retroactively kills impossible steal branches.
-3. **Sidebar card totals** — every world must match the exact hand sizes the
-   UI displays.
-4. **Discard arithmetic** — discarding k cards proves the hand was 2k or 2k+1.
-5. **Trade offers** — you can only offer cards you hold (give side only; the
-   ask side is a wish, not evidence).
+## The extension
 
-Colliding worlds merge by summing mass, so steal-order permutations collapse.
-Measured over 400 simulated games the peak world count is p50=8, p99=99,
-max=273 — exact inference is effectively free, so nothing is sampled or
-approximated, ever.
+Two views: per-resource belief (exact count when provable, otherwise
+expected value, min–max, and P(≥1) — proven values render differently from
+estimates, because they are different kinds of knowledge), and derived
+predicates (victory points including expected hidden VP, P(can afford each
+build), bank-trade capability, Knight threat, discard risk). Hover anything
+for a plain-language explanation. Your seat is detected automatically.
 
-The dev-card deck (14 Knights, 5 VP, 2 each of the rest) gets the same
-treatment in a second world set: buys branch over the remaining deck, revealed
-plays prune, and hidden-VP probability falls out as pure deduction.
-
-**There are no tunable parameters anywhere.** Deduction plus one exact game
-rule. A consequence worth stating: the probabilities are calibrated by
-construction, so the test suite treats calibration as a *bug detector* — if
-70% claims stop landing 70% of the time, something is misparsed.
-
-## Hard-won implementation notes
-
-Things the DOM taught us the hard way, encoded in code and tests:
-
-- The log is a **recycling virtual scroller** — node identity is meaningless;
-  `data-index` is the only truth. Events apply strictly in contiguous order
-  behind a watermark. A gap stalls the tracker; it never skips ahead.
-- Entries **render progressively** (text first, card images later). Every
-  entry must read identically twice before it counts, and entries whose
-  grammar requires images are held until the images exist.
-- Player identity is the **inline color** on the name span — names are
-  duplicable and contain digits. Cards are keyed on **img src basenames**,
-  never `alt` text.
-- Road Building's free roads are logged with the *placed* verb, paid roads
-  with *built*. The log's own verb distinction is the cost model.
-- The `virtualScroller` element isn't necessarily what scrolls. Find the
-  element with actual scroll range before touching `scrollTop`.
-- When you tab out, **a bot plays your turns** and logs slightly different
-  lines. The tracker survives this; the fixtures include such a game.
-- On any contradiction the tracker rebuilds itself from the full log rather
-  than showing wrong numbers. Wrong-but-confident is the one unforgivable
-  failure mode for a tool like this.
+Install: `chrome://extensions` → Developer mode → **Load unpacked** → this
+directory → open a colonist.io game.
 
 ## Testing
 
 ```
-npm test    # node --test, no dependencies
+npm test        # node --test, no dependencies
+npm run analyze # regenerate docs/analysis.md + figures
 ```
 
-- **Replay fixtures**: three captured games (bots and real players, including
-  Road Building, Monopoly, disconnects, and a full game to victory) must
-  replay with zero contradictions and land on the exact hand totals the game
-  UI showed at capture time.
-- **Simulator**: seeded random legal games with ground truth; the invariant
-  is that truth never leaves the belief support with nonzero mass.
-- **Calibration**: across 400 rule-exact games, predicted probabilities must
-  match empirical frequencies bucket by bucket.
-- **Selector contracts**: the DOM anchors the extension relies on are pinned
-  against captured HTML snapshots, so a site redeploy fails loudly.
+Three captured games (bots and humans; Monopoly, Road Building, disconnects,
+a full game to victory) must replay with **zero contradictions** and land on
+the exact hand totals the game UI showed at capture time. A seeded simulator
+asserts ground truth never leaves the belief support, reliability is checked
+bucket-by-bucket, and the DOM anchors are pinned by selector-contract tests
+against captured HTML so a site redeploy fails loudly.
 
 ## Scope and fair use
 
-Built for personal use in unranked games against bots. It automates nothing —
-it plays no moves, clicks no buttons, and sees nothing hidden; it does the
-bookkeeping a strong player does in their head. If you use it beyond that
-context, that's between you and colonist.io's terms of service.
+Built for personal use in unranked games against bots. It automates nothing
+— it plays no moves, clicks no buttons, and sees nothing hidden; it does the
+bookkeeping a strong player does in their head, and then measures how far
+that bookkeeping can go.

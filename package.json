@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Chrome extension (MV3) that tracks resource hands from the colonist.io game log",
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test test/",
+    "analyze": "node analysis/run.js"
   }
 }

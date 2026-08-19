@@ -34,7 +34,13 @@
   }
 
   class Belief {
-    constructor() {
+    // opts (analysis/ablation only — production uses every constraint):
+    //   disableMonopolyCount: apply Monopoly transfers without the announced-
+    //     count constraint (branch over consistent compositions instead)
+    //   disableDiscardArith: skip the 2k/2k+1 pre-total check and the
+    //     discardPending >=8 prune
+    constructor(opts = {}) {
+      this.opts = opts;
       this.order = []; // player colors in first-seen order
       this.pos = new Map(); // color -> index into order
       this.worlds = new Map([['', 1]]);
@@ -135,9 +141,11 @@
           const vec = cardsToVec(event.cards);
           const k = vec.reduce((s, n) => s + n, 0);
           this._transform((arr, m) => {
-            let total = 0;
-            for (let r = 0; r < R; r++) total += arr[pi * R + r];
-            if (total !== 2 * k && total !== 2 * k + 1) return [];
+            if (!this.opts.disableDiscardArith) {
+              let total = 0;
+              for (let r = 0; r < R; r++) total += arr[pi * R + r];
+              if (total !== 2 * k && total !== 2 * k + 1) return [];
+            }
             const a = arr.slice();
             for (let r = 0; r < R; r++) {
               a[pi * R + r] -= vec[r];
@@ -150,6 +158,7 @@
         }
         case 'discardPending': {
           // "Bot is selecting cards to discard for P" — P holds 8+ cards.
+          if (this.opts.disableDiscardArith) break;
           this.ensurePlayer(event.player);
           const pi = this._pi(event.player);
           this._transform((arr, m) => {
@@ -227,12 +236,13 @@
             for (let p = 0; p < this.order.length; p++) {
               if (p !== pi) total += arr[p * R + ri];
             }
-            if (total !== n) return []; // strongest prune in the game
+            // announced count pins the global total (ablatable for analysis)
+            if (!this.opts.disableMonopolyCount && total !== n) return [];
             const a = arr.slice();
             for (let p = 0; p < this.order.length; p++) {
               if (p !== pi) a[p * R + ri] = 0;
             }
-            a[pi * R + ri] += n;
+            a[pi * R + ri] += total; // === n when the constraint is active
             return [[a, m]];
           }, event);
           break;
@@ -345,6 +355,16 @@
 
     worldCount() {
       return this.worlds.size;
+    }
+
+    // Shannon entropy of the world distribution, in bits: how much is still
+    // unknown about the complete assignment of hidden cards.
+    jointEntropyBits() {
+      let h = 0;
+      for (const m of this.worlds.values()) {
+        if (m > 0) h -= m * Math.log2(m);
+      }
+      return h;
     }
 
     // The game UI shows exact per-player card totals. Feed them in here to
