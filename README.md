@@ -62,6 +62,18 @@ rule); worlds then die to hard constraints:
 5. **Trade offers** — you can only offer cards you hold (give side only;
    the ask side is a wish, not evidence).
 
+One channel is not in the log at all: **your own dev cards**. Colonist never
+names a drawn card to anyone — `P bought` is the entire line, even when P is
+you — so the tracker treats every purchase as a branch over the deck, yours
+included. But you can *see* your hand, so you can tell it. That is an
+observation rather than a guess, and it prunes worlds outright: your own row
+becomes exact, and because the deck is a shared pool, so does everyone
+else's estimate. Declaring one Victory Point takes a VP out of the 25 cards
+your opponents are drawing from. Claims are kept honest against the log
+rather than trusted forever — playing a card decrements the count (still
+exact), while drawing an unseen one weakens every exact count to a lower
+bound, since a hand can only have grown.
+
 Colliding worlds merge by summing mass, so steal-order permutations
 collapse. Player *choices* (what they didn't build, what they ask for) have
 policy-dependent likelihoods, so they are deliberately modeled by
@@ -73,7 +85,7 @@ probabilities as pure deduction.
 ```
 src/parse.js    DOM token stream -> typed events (empirical log grammar)
 src/belief.js   Map<worldKey, mass> over complete hand assignments
-src/insights.js dev-card deck belief (hidden VP) + public VP tracking
+src/insights.js dev-card deck belief (hidden VP, draw odds) + public VP
 src/ingest.js   virtual-scroller observer, data-index watermark, recovery
 src/panel.js    sidebar reader: card counts, colors, self detection
 src/overlay.js  the HUD (shadow DOM, uses the game's own card art)
@@ -95,6 +107,19 @@ estimates, because they are different kinds of knowledge), and derived
 predicates (victory points including expected hidden VP, P(can afford each
 build), bank-trade capability, Knight threat, discard risk). Hover anything
 for a plain-language explanation. Your seat is detected automatically.
+
+The insights view also carries the **deck**: the odds on the next
+development card, per type, derived from the same world set — every world
+implies a composition for what's left, so the answer is one mass-sum away.
+Draws are exchangeable (the deck is shuffled once and seen by nobody), so
+that single distribution is the answer for *every* future draw, not just the
+next one; a useful invariant falls out, which is that the odds sit at the
+deck's opening ratios no matter how many cards have been bought, and move
+only when something is actually revealed. Multi-draw questions are genuine
+joints and get computed as such — "a VP within your next 2 buys" is
+hypergeometric per world, not a repeated coin flip. Alongside it is where
+you hand over your own cards: click a type to declare how many you hold, and
+watch the rest of the table sharpen.
 
 Install: `chrome://extensions` → Developer mode → **Load unpacked** → this
 directory → open a colonist.io game.

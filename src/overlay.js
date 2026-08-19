@@ -17,6 +17,16 @@
     grain: ['#e2b33c', 'G'], ore: ['#7c8b99', 'O'],
   };
   const POS_KEY = 'crt-hud-pos';
+  // Dev-card display names. Kept here rather than imported for the same
+  // reason RESOURCES is: this is the view layer's own vocabulary.
+  const DEV_ORDER = ['knight', 'vp', 'monopoly', 'yop', 'roadbuilding'];
+  const DEV_TEXT = {
+    knight: 'Knight', vp: 'VP', monopoly: 'Mono', yop: 'YoP', roadbuilding: 'Road',
+  };
+  const DEV_FULL = {
+    knight: 'Knight', vp: 'Victory Point', monopoly: 'Monopoly',
+    yop: 'Year of Plenty', roadbuilding: 'Road Building',
+  };
 
   const CSS = `
     :host { all: initial; }
@@ -100,6 +110,42 @@
     }
     .banner.stall { background: rgba(217, 163, 68, 0.14); color: #d9a344; }
     .banner.err { background: rgba(207, 95, 74, 0.16); color: #e08a78; }
+    /* deck odds + your own declared cards */
+    .sect { margin: 7px 8px 0; padding-top: 6px; border-top: 1px solid #3d362a; }
+    .sect-h {
+      display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px;
+      font-size: 9px; font-weight: 600; letter-spacing: 0.12em;
+      color: #97907e; text-transform: uppercase;
+    }
+    .sect-h .sub {
+      letter-spacing: 0; text-transform: none; color: #6e6753;
+      font-size: 10px; font-weight: 400; margin-left: auto;
+    }
+    .devrow { display: flex; gap: 3px; }
+    .devcell {
+      flex: 1 1 0; min-width: 0; text-align: center; padding: 3px 1px;
+      border-radius: 5px; background: rgba(236, 225, 200, 0.045);
+    }
+    .devcell .dn { display: block; font-size: 12.5px; font-weight: 650; color: #d9cfb4; }
+    .devcell .dl {
+      display: block; font-size: 8px; color: #8b8471; letter-spacing: 0.02em;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .devcell.gone .dn { color: #55503f; font-weight: 400; }
+    button.devcell {
+      all: unset; box-sizing: border-box; flex: 1 1 0; min-width: 0;
+      text-align: center; padding: 3px 1px; border-radius: 5px; cursor: pointer;
+      background: rgba(236, 225, 200, 0.045);
+      position: relative; /* all:unset drops the [data-tip] anchor */
+    }
+    button.devcell:hover { background: rgba(236, 225, 200, 0.13); }
+    button.devcell:focus-visible { outline: 1px solid #97907e; }
+    .devcell .un { color: #55503f; font-weight: 400; }
+    .devcell .ex { color: #7fb069; }
+    .devcell .lb { color: #d9a344; }
+    .fish { margin-top: 4px; font-size: 10px; color: #8b8471; }
+    .fish b { color: #d9cfb4; font-weight: 650; }
+    .note { margin-top: 4px; font-size: 10px; color: #d9a344; }
     .selfpick { padding: 0 11px 9px; font-size: 11px; color: #97907e; }
     .selfpick .pick {
       display: inline-block; width: 15px; height: 15px; cursor: pointer;
@@ -126,6 +172,8 @@
     td:first-child[data-tip]:hover::after,
     tr td:nth-child(2)[data-tip]:hover::after { left: 0; transform: none; }
     tr td:last-child[data-tip]:hover::after { left: auto; right: 0; transform: none; }
+    /* the deck/hand explanations are full sentences — let them wrap */
+    .sect [data-tip]:hover::after { white-space: normal; width: 208px; }
   `;
 
   function fmtMean(x) {
@@ -161,9 +209,10 @@
   }
 
   class Overlay {
-    constructor({ onSelectSelf, onReset }) {
+    constructor({ onSelectSelf, onReset, onCycleSelfDev }) {
       this.onSelectSelf = onSelectSelf;
       this.onReset = onReset;
+      this.onCycleSelfDev = onCycleSelfDev || (() => {});
       this.collapsed = false;
       this.view = 'resources'; // 'resources' | 'insights'
       this.root = null;
@@ -290,6 +339,57 @@
         }).join('');
       }
 
+      // Deck odds. Shown only in the insights view, where the rest of the
+      // "what can they do to me" numbers live.
+      const showDev = this.view === 'insights' && state.players.length > 0;
+      const deck = state.deck;
+      const deckSection = showDev && deck && deck.remaining > 0
+        ? `<div class="sect">
+            <div class="sect-h">Next dev card
+              <span class="sub">${deck.remaining} left</span></div>
+            <div class="devrow">${DEV_ORDER.map((t) => {
+              const p = deck.byType[t] || 0;
+              const tip = `${(100 * p).toFixed(1)}% chance the next card off the deck is a ${
+                DEV_FULL[t]}. Draws are exchangeable, so this is the chance for any future draw, not just the next one.`;
+              return `<div class="devcell${p < 0.005 ? ' gone' : ''}" data-tip="${esc(tip)}">
+                  <span class="dn">${(100 * p).toFixed(0)}</span>
+                  <span class="dl">${DEV_TEXT[t]}</span>
+                </div>`;
+            }).join('')}</div>
+            <div class="fish" data-tip="Chance at least one Victory Point card turns up if you buy that many dev cards in a row, starting now.">
+              a VP in your next 2 buys <b>${(100 * deck.pVp2).toFixed(0)}%</b>
+              · 3 buys <b>${(100 * deck.pVp3).toFixed(0)}%</b>
+            </div>
+          </div>`
+        : showDev && deck && deck.remaining === 0
+          ? '<div class="sect"><div class="sect-h">Next dev card <span class="sub">deck empty</span></div></div>'
+          : '';
+
+      // Your own hand is an observation, not a hidden variable — but only you
+      // can see it, so this is where you hand it over.
+      const sd = state.selfDev;
+      const myDevSection = showDev && sd && (sd.unknown > 0 || sd.note)
+        ? `<div class="sect">
+            <div class="sect-h">Your dev cards
+              <span class="sub">${sd.unknown} unplayed</span></div>
+            <div class="devrow">${DEV_ORDER.map((t) => {
+              const d = sd.declared[t];
+              const cls = !d ? 'un' : d.exact ? 'ex' : 'lb';
+              const txt = !d ? '?' : d.exact ? String(d.n) : '≥' + d.n;
+              const tip = !d
+                ? `Click to tell the tracker how many ${DEV_FULL[t]} cards you are holding. What you can see is proof, so it prunes worlds outright — and because the deck is shared, it sharpens every opponent's estimate too.`
+                : d.exact
+                  ? `You told the tracker you hold exactly ${d.n} ${DEV_FULL[t]}. Click to raise it; click past your card count to clear.`
+                  : `You have drawn since you last checked, so this is now only a lower bound: at least ${d.n} ${DEV_FULL[t]}. Click to confirm what you actually hold.`;
+              return `<button class="devcell" data-dev="${t}" data-tip="${esc(tip)}">
+                  <span class="dn ${cls}">${txt}</span>
+                  <span class="dl">${DEV_TEXT[t]}</span>
+                </button>`;
+            }).join('')}</div>
+            ${sd.note ? `<div class="note">${esc(sd.note)}</div>` : ''}
+          </div>`
+        : '';
+
       const status = state.error ? 'frozen'
         : state.stalledAt != null || state.recovering ? 'stalled' : '';
       const footBits = [];
@@ -307,6 +407,8 @@
         ${state.players.length
           ? `<table>${headRow}${rows}</table>`
           : '<div class="empty">Watching for a game — hands appear here once the log starts.</div>'}
+        ${deckSection}
+        ${myDevSection}
         ${state.needSelf
           ? `<div class="selfpick">your seat: ${state.players
               .map((pl) => `<span class="pick" data-self="${pl.color}" style="background:${pl.color}" title="${esc(pl.name)}"></span>`)
@@ -338,6 +440,9 @@
 
       this.hud.querySelectorAll('[data-self]').forEach((el) =>
         el.addEventListener('click', () => this.onSelectSelf(el.getAttribute('data-self')))
+      );
+      this.hud.querySelectorAll('[data-dev]').forEach((el) =>
+        el.addEventListener('click', () => this.onCycleSelfDev(el.getAttribute('data-dev')))
       );
       this.hud.querySelector('[data-act="reset"]').addEventListener('click', () => this.onReset());
       this.hud.querySelector('[data-act="view"]').addEventListener('click', () => {

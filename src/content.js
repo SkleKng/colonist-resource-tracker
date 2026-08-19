@@ -6,11 +6,13 @@
   if (window.__crtLoaded) return;
   window.__crtLoaded = true;
 
-  const { Parser, Belief, Ingestor, findScroller, Overlay, findPanel, readPanel, mapRowsToColors, readBankCounts, DevBelief, VPTracker, COSTS } = window.CRT;
+  const { Parser, Belief, Ingestor, findScroller, Overlay, findPanel, readPanel, mapRowsToColors, readBankCounts, DevBelief, VPTracker, SelfDevDeclaration, COSTS } = window.CRT;
   const TAG = '[colonist-tracker]';
 
   let parser, belief, ingestor, overlay;
   let devBelief, vpTracker, devDisabled;
+  let selfDev; // SelfDevDeclaration — the dev cards you told us you hold
+  let selfDevNote; // one-line UI complaint when a declaration was rejected
   let roster; // color -> name
   let status; // { stalledAt, stallKind, recovering, error, diverged }
   let panelState; // { lastSig, stable, strikes, lastBankWarn, lastBankRead, bankStable }
@@ -25,6 +27,8 @@
     devBelief = new DevBelief();
     vpTracker = new VPTracker();
     devDisabled = false;
+    selfDev = new SelfDevDeclaration();
+    selfDevNote = null;
     seenRoll = false;
     lastRoadBuilding = null;
     ingestor = null;
@@ -59,6 +63,11 @@
     devBelief = new DevBelief();
     vpTracker = new VPTracker();
     devDisabled = false;
+    // The whole log is about to be replayed, so rewind the declaration to
+    // what you actually told us and let the replay re-fold it — otherwise the
+    // replayed buys and plays would be counted against it a second time.
+    selfDevNote = null;
+    selfDev.rewind();
     seenRoll = false;
     lastRoadBuilding = null;
     status = { stalledAt: null, stallKind: null, recovering: false, error: null, diverged: false };
@@ -78,6 +87,43 @@
       if (cardIcons[res]) continue;
       const img = document.querySelector(`img[src*="card_${res}."]`);
       if (img) cardIcons[res] = img.src;
+    }
+  }
+
+  // --- your own dev cards -------------------------------------------------
+  //
+  // The log never names a drawn card — not even yours ("P bought" is the whole
+  // line, whoever P is). But you can SEE your hand, so you can tell the
+  // tracker, and that is an observation rather than a guess: it prunes worlds
+  // outright. Because the deck is a shared pool, declaring even a single VP
+  // sharpens every opponent's hidden-VP estimate and the draw odds too.
+  //
+  // SelfDevDeclaration (insights.js) owns the bookkeeping that keeps the
+  // claim honest as you play, draw, and resync; this layer only decides what
+  // to do when it stops fitting the log.
+
+  // A live claim that stops fitting the log is dropped, not reconciled: the
+  // log is the ground truth and a stale claim is exactly the wrong-but-
+  // confident failure this tracker refuses to have.
+  function dropStaleSelfDev(err) {
+    if (!err) return;
+    console.warn(TAG, 'declared dev cards contradict the log — dropping them:', err);
+    selfDev.clear();
+    selfDevNote = 'your card claim no longer matches the log — re-enter it';
+  }
+
+  // Condition the dev belief on the declaration. Returns an error message
+  // rather than throwing — constrainHolding leaves the belief untouched when
+  // it contradicts, so the caller can simply decline the claim.
+  function applySelfDev() {
+    if (devDisabled || !parser.selfColor) return null;
+    const constraints = selfDev.constraints();
+    if (!constraints) return null;
+    try {
+      devBelief.constrainHolding(parser.selfColor, constraints);
+      return null;
+    } catch (e) {
+      return e.message;
     }
   }
 
@@ -128,7 +174,38 @@
       recovering: status.recovering,
       icons: cardIcons,
       insights: belief.order.length ? computeInsights() : null,
+      deck: deckSnapshot(),
+      selfDev: selfDevSnapshot(),
     };
+  }
+
+  // Odds on the next card off the deck. By exchangeability this same marginal
+  // is the answer for every future draw, so it needs no "which draw" input;
+  // the multi-draw numbers are genuine joints and do need one.
+  function deckSnapshot() {
+    if (devDisabled) return null;
+    try {
+      const d = devBelief.deckStats();
+      return {
+        remaining: d.remaining,
+        byType: d.byType,
+        pVp2: devBelief.pDrawContains('vp', 2),
+        pVp3: devBelief.pDrawContains('vp', 3),
+      };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function selfDevSnapshot() {
+    if (devDisabled || !parser.selfColor) return null;
+    let unknown;
+    try {
+      unknown = devBelief.handStats(parser.selfColor).unknown;
+    } catch (e) {
+      return null;
+    }
+    return { unknown, declared: selfDev.snapshot(), note: selfDevNote };
   }
 
   function render() {
@@ -176,9 +253,18 @@
         // resource tracking must never depend on it.
         try {
           devBelief.apply(ev);
+          if (ev.player === parser.selfColor) selfDev.track(ev);
         } catch (e) {
           devDisabled = true;
           console.warn(TAG, 'dev-card insights disabled:', e.message);
+        }
+        // Re-assert your declared hand after EVERY event, not once per batch.
+        // Conditioning otherwise commutes with these updates, but a draw is
+        // the exception: it weakens the claim, so a batch containing one of
+        // your purchases would only ever apply the weakened bound and the
+        // exact claim about the hand you held beforehand would be lost.
+        if (!devDisabled && selfDev.isLiveAt(ev.index)) {
+          dropStaleSelfDev(applySelfDev());
         }
       }
       if (ev.type === 'unparsed') {
@@ -327,6 +413,33 @@
     onReset: () => {
       console.log(TAG, 'manual reset');
       resetState();
+    },
+    // Cycle one dev-card type through: undeclared -> 0 -> 1 -> ... -> all of
+    // your unknown cards -> undeclared. A weakened lower bound confirms back
+    // to exact on the first click, since clicking means you just looked.
+    onCycleSelfDev: (type) => {
+      if (devDisabled || !parser.selfColor) return;
+      let unknown = 0;
+      try {
+        unknown = devBelief.handStats(parser.selfColor).unknown;
+      } catch (e) {
+        return;
+      }
+      const prev = selfDev.snapshot();
+      selfDev.cycle(type, unknown);
+      const err = applySelfDev();
+      if (err) {
+        // Impossible claim (e.g. more cards than you hold) — decline it and
+        // say so; the belief was never touched.
+        selfDev.restore(prev);
+        selfDevNote = 'that would contradict the log';
+      } else {
+        selfDevNote = null;
+        // Re-anchor at the current log position so a later resync rebuilds
+        // from this.
+        selfDev.anchorAt(ingestor ? ingestor.watermark : -1);
+      }
+      render();
     },
   });
   overlay.mount();
