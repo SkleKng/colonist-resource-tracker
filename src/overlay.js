@@ -209,10 +209,11 @@
   }
 
   class Overlay {
-    constructor({ onSelectSelf, onReset, onCycleSelfDev }) {
+    constructor({ onSelectSelf, onReset, onCycleSelfDev, onCopyDiagnostics }) {
       this.onSelectSelf = onSelectSelf;
       this.onReset = onReset;
       this.onCycleSelfDev = onCycleSelfDev || (() => {});
+      this.onCopyDiagnostics = onCopyDiagnostics || (() => {});
       this.collapsed = false;
       this.view = 'resources'; // 'resources' | 'insights'
       this.root = null;
@@ -414,6 +415,7 @@
       }
       if (state.unparsed) footBits.push(`<span class="warn">${state.unparsed} unparsed</span>`);
       if (state.diverged && !state.error) footBits.push('<span class="warn">log changed — reset?</span>');
+      if (state.diagNote) footBits.push(`<span class="exact">${esc(state.diagNote)}</span>`);
 
       const body = this.collapsed ? '' : `
         ${state.players.length
@@ -446,6 +448,7 @@
           <span class="title">Tracker</span>
           <span class="spacer"></span>
           <button class="btn" data-act="view" title="${this.view === 'resources' ? 'Show insights (VP, builds, threats)' : 'Show resources'}">${this.view === 'resources' ? '◈' : '▦'}</button>
+          <button class="btn" data-act="diag" title="Copy diagnostics to clipboard">⎘</button>
           <button class="btn" data-act="reset" title="Reset tracker">↺</button>
           <button class="btn" data-act="collapse" title="${this.collapsed ? 'Expand' : 'Collapse'}">${this.collapsed ? '▸' : '▾'}</button>
         </div>${body}`;
@@ -456,6 +459,7 @@
       this.hud.querySelectorAll('[data-dev]').forEach((el) =>
         el.addEventListener('click', () => this.onCycleSelfDev(el.getAttribute('data-dev')))
       );
+      this.hud.querySelector('[data-act="diag"]').addEventListener('click', () => this.onCopyDiagnostics());
       this.hud.querySelector('[data-act="reset"]').addEventListener('click', () => this.onReset());
       this.hud.querySelector('[data-act="view"]').addEventListener('click', () => {
         this.view = this.view === 'resources' ? 'insights' : 'resources';

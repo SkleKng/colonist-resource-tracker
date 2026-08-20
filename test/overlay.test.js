@@ -175,3 +175,13 @@ test('overlay: manual controls return only when the hand cannot be read', () => 
   assert.match(html, /2 unplayed/);
   assert.doesNotMatch(html, /read from your hand/);
 });
+
+test('overlay: the diagnostics button is always present and confirms', () => {
+  // It is the only way a live session can be reported back, so it must not
+  // depend on any game state being present.
+  const html = renderHtml(baseState({ players: [], stats: {}, insights: null, deck: null, selfDev: null }));
+  assert.match(html, /data-act="diag"/, 'diagnostics button must survive the pre-game state');
+
+  const withNote = renderHtml(baseState({ diagNote: 'diagnostics copied' }));
+  assert.match(withNote, /diagnostics copied/);
+});

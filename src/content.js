@@ -15,6 +15,7 @@
   let selfDevNote; // one-line UI complaint when a declaration was rejected
   let selfHand; // { dev, total } last accepted read of your own hand, or null
   let selfHandState; // { lastSig, stable, warned }
+  let diagNote; // transient confirmation after a diagnostics copy
   let roster; // color -> name
   let status; // { stalledAt, stallKind, recovering, error, diverged }
   let panelState; // { lastSig, stable, strikes, lastBankWarn, lastBankRead, bankStable }
@@ -215,6 +216,60 @@
     return !devDisabled && devBelief.worlds.size <= DEV_STATS_WORLD_LIMIT;
   }
 
+  // --- diagnostics --------------------------------------------------------
+  //
+  // One click in the HUD copies this. It is everything needed to tell whether
+  // a live session is actually working: what was read off the page, what was
+  // inferred from the log, and any place the two disagreed. Content scripts
+  // run in an isolated world, so none of it is reachable from the page or
+  // from colonist's own scripts — it only exists for a human to hand over.
+  function diagnostics() {
+    let handRead = null;
+    try {
+      handRead = readHandInventory();
+    } catch (e) {
+      handRead = { error: String(e && e.message) };
+    }
+    let version = null;
+    try {
+      version = chrome.runtime.getManifest().version;
+    } catch (e) { /* not worth failing a dump over */ }
+    return {
+      version,
+      url: typeof location !== 'undefined' ? location.href : null,
+      selfColor: parser.selfColor,
+      selfInferred: parser.selfInferred,
+      players: belief.order.map((c) => ({
+        color: c,
+        name: roster.get(c) || null,
+        isSelf: c === parser.selfColor,
+        vpPublic: vpTracker.publicVP(c),
+        devUnknown: devDisabled ? null : devBelief.unknownCount(c),
+      })),
+      log: {
+        watermark: ingestor ? ingestor.watermark : null,
+        drained: ingestor ? ingestor.isDrained() : null,
+        stalledAt: status.stalledAt,
+        stallKind: status.stallKind,
+        error: status.error,
+        resyncs: resync.count,
+        unparsedCount: parser.unparsed.length,
+        unparsedTail: parser.unparsed.slice(-5),
+      },
+      resources: { worlds: belief.worldCount(), bank: belief.bank },
+      dev: devDisabled ? 'disabled' : {
+        worlds: devBelief.worlds.size,
+        played: devBelief.played,
+        deck: devStatsAffordable() ? devBelief.deckStats() : 'skipped (world count over limit)',
+      },
+      // the whole point: what the page says your hand is, vs what was accepted
+      handRead,
+      handAccepted: selfHand,
+      handGate: selfHandState,
+      manualDeclaration: selfDev ? selfDev.snapshot() : null,
+    };
+  }
+
   // Derived predicates per player — each is one mass-sum over the exact
   // world set, so this is cheap even at the measured p99 world counts.
   function computeInsights() {
@@ -264,6 +319,7 @@
       insights: belief.order.length ? computeInsights() : null,
       deck: deckSnapshot(),
       selfDev: selfDevSnapshot(),
+      diagNote,
     };
   }
 
@@ -507,6 +563,25 @@
     onReset: () => {
       console.log(TAG, 'manual reset');
       resetState();
+    },
+    // Copy a full diagnostic dump. The clipboard write needs a user gesture,
+    // which a click is; if it is blocked anyway, fall back to the console.
+    onCopyDiagnostics: () => {
+      const text = JSON.stringify(diagnostics(), null, 1);
+      const done = (msg) => {
+        diagNote = msg;
+        render();
+        setTimeout(() => { diagNote = null; render(); }, 3000);
+      };
+      try {
+        navigator.clipboard.writeText(text).then(
+          () => done('diagnostics copied'),
+          () => { console.log(TAG, 'diagnostics:', text); done('copy blocked — see console'); }
+        );
+      } catch (e) {
+        console.log(TAG, 'diagnostics:', text);
+        done('copy blocked — see console');
+      }
     },
     // Cycle one dev-card type through: undeclared -> 0 -> 1 -> ... -> all of
     // your unknown cards -> undeclared. A weakened lower bound confirms back
