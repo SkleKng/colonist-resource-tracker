@@ -149,6 +149,11 @@
   //   e[e.RoadBuilding=14] e[e.YearOfPlenty=15]
   // (the bundle also has an unrelated Knight=6 in a different enum — this map
   // is scoped to card enums, and the image has to agree anyway)
+  //
+  // Confirmed against live captures: lumber(1), wool(3), grain(4), knight(11),
+  // vp(12), roadbuilding(14). Monopoly(13) and yearofplenty(15) are still
+  // bundle-only — never yet seen rendered — which costs nothing if wrong,
+  // because a disagreeing card is refused rather than relabelled.
   const HAND_CARD_ENUM = {
     1: 'lumber', 2: 'brick', 3: 'wool', 4: 'grain', 5: 'ore',
     11: 'knight', 12: 'vp', 13: 'monopoly', 14: 'roadbuilding', 15: 'yop',

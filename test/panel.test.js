@@ -220,3 +220,35 @@ test('panel and ingest agree on how an image basename is derived', () => {
 test('readHandInventory returns null when there is no inventory on the page', () => {
   assert.strictEqual(readHandInventory({ querySelector: () => null }), null);
 });
+
+test('hand inventory: a live hand holding Victory Points reads correctly', () => {
+  // The case the first capture could not cover. VP had been pinned from
+  // colonist's bundle alone; this is the same claim confirmed against bytes
+  // taken off a real game, and it is the card the whole feature exists for.
+  const cap = require('./fixtures/hand-vp.json');
+  const t = tallyHandCards(cap.cards);
+  assert.deepStrictEqual(t.dev, cap.expected.dev, 'VP must read as card_vp / enum 12');
+  assert.strictEqual(t.devTotal, cap.expected.devTotal);
+  assert.strictEqual(t.unidentified, 0, 'nothing in a real hand should be unrecognisable');
+
+  // Resource cards share the inventory with dev cards and must not leak into
+  // the dev tally — a leak here would corrupt the belief, not just the UI.
+  assert.deepStrictEqual(t.resources, cap.expected.resources);
+  assert.strictEqual(t.resTotal, cap.expected.resTotal);
+
+  // Both sidebar badges agreed with the element counts in the live capture.
+  // That equality is exactly the gate the reader uses before conditioning,
+  // so it has to hold on real data or the feature silently never fires.
+  assert.strictEqual(t.devTotal, cap.expected.sidebarDev, 'dev cross-check');
+  assert.strictEqual(t.resTotal, cap.expected.sidebarRes, 'resource cross-check');
+});
+
+test('hand inventory: one element per card, even for repeats', () => {
+  // The bank collapses a stack to three elements plus a count badge. The hand
+  // does not -- 3 grain came through as 3 elements, and 2 VP as 2. If the
+  // hand ever starts collapsing, this is where it shows up.
+  const cap = require('./fixtures/hand-vp.json');
+  assert.strictEqual(cap.cards.length, cap.expected.devTotal + cap.expected.resTotal);
+  assert.strictEqual(tallyHandCards(cap.cards).resources.grain, 3);
+  assert.strictEqual(tallyHandCards(cap.cards).dev.vp, 2, 'duplicates of a hidden type');
+});
