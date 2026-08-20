@@ -62,6 +62,31 @@ rule); worlds then die to hard constraints:
 5. **Trade offers** — you can only offer cards you hold (give side only;
    the ask side is a wish, not evidence).
 
+One channel is not in the log at all: **your own dev cards**. Colonist never
+names a drawn card to anyone — `P bought` is the entire line, even when P is
+you — so a purchase is a branch over the deck for every player, including
+the one who can see what they drew. But the game renders your hand face up
+to you, and that hand is in the DOM (`#player-card-inventory`), so the
+tracker reads it. Nothing is typed in.
+
+Your dev cards are therefore an observation, not a hidden variable, and they
+prune worlds outright. Your own row goes exact — and because the deck is a
+shared pool, so does everyone else's: holding one Victory Point takes a VP
+out of the 25 cards your opponents are drawing from, which sharpens their
+hidden-VP estimates and the draw odds below. Proving a card *absent* pays
+just as well as proving one present.
+
+A wrong constraint is worse than no constraint, so the read has to survive
+four checks before it is believed: it must come back identical twice (cards
+animate in), every card must be identified by its art *and* its
+`data-card-enum` independently, the log must be fully applied, and the
+number of cards on screen must equal the number the belief thinks you hold.
+Any disagreement means the DOM and the log are a beat apart, and the read is
+skipped rather than forced. If colonist ever renames the art or renumbers
+the enum, the reader refuses the hand and says so instead of relabelling
+your Victory Point as a Knight; a click-to-declare fallback appears in its
+place.
+
 Colliding worlds merge by summing mass, so steal-order permutations
 collapse. Player *choices* (what they didn't build, what they ask for) have
 policy-dependent likelihoods, so they are deliberately modeled by
@@ -73,7 +98,7 @@ probabilities as pure deduction.
 ```
 src/parse.js    DOM token stream -> typed events (empirical log grammar)
 src/belief.js   Map<worldKey, mass> over complete hand assignments
-src/insights.js dev-card deck belief (hidden VP) + public VP tracking
+src/insights.js dev-card deck belief (hidden VP, draw odds) + public VP
 src/ingest.js   virtual-scroller observer, data-index watermark, recovery
 src/panel.js    sidebar reader: card counts, colors, self detection
 src/overlay.js  the HUD (shadow DOM, uses the game's own card art)
@@ -95,6 +120,19 @@ estimates, because they are different kinds of knowledge), and derived
 predicates (victory points including expected hidden VP, P(can afford each
 build), bank-trade capability, Knight threat, discard risk). Hover anything
 for a plain-language explanation. Your seat is detected automatically.
+
+The insights view also carries the **deck**: the odds on the next
+development card, per type, derived from the same world set — every world
+implies a composition for what's left, so the answer is one mass-sum away.
+Draws are exchangeable (the deck is shuffled once and seen by nobody), so
+that single distribution is the answer for *every* future draw, not just the
+next one; a useful invariant falls out, which is that the odds sit at the
+deck's opening ratios no matter how many cards have been bought, and move
+only when something is actually revealed. Multi-draw questions are genuine
+joints and get computed as such — "a VP within your next 2 buys" is
+hypergeometric per world, not a repeated coin flip. Alongside it, your own
+dev cards are listed as read from your hand — the input to all of the above,
+and the reason your rivals' numbers are sharper than the log alone allows.
 
 Install: `chrome://extensions` → Developer mode → **Load unpacked** → this
 directory → open a colonist.io game.

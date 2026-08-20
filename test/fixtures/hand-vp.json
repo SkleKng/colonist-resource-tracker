@@ -1,0 +1,39 @@
+{
+  "_comment": [
+    "Second live capture of #player-card-inventory (2026-08-20), taken while",
+    "holding Victory Point cards -- the case the first capture could not cover.",
+    "Produced by tools/capture-vp.js, which records each card's data-card-enum",
+    "alongside its art basename.",
+    "",
+    "What this pins that the first capture could not:",
+    "  - Victory Point renders as card_vp with data-card-enum 12, confirming",
+    "    from real bytes what had only been read out of colonist's bundle",
+    "  - a hand can hold more than one of a hidden type (2 VP here)",
+    "  - resource cards live in the SAME inventory as dev cards and must be",
+    "    bucketed apart: lumber=1, wool=3, grain=4 seen live",
+    "  - one element per physical card holds for resources too (3 grain =",
+    "    3 elements), so the hand really does not collapse stacks the way the",
+    "    bank does",
+    "  - both sidebar badges agreed with the element counts (dev 2, res 5),",
+    "    which is the cross-check the reader gates on"
+  ],
+  "capturedAt": "2026-08-20T03:44:45.970Z",
+  "expected": {
+    "dev": { "vp": 2 },
+    "resources": { "lumber": 1, "wool": 1, "grain": 3 },
+    "devTotal": 2,
+    "resTotal": 5,
+    "sidebarDev": 2,
+    "sidebarRes": 5,
+    "unidentified": 0
+  },
+  "cards": [
+    { "enum": "1", "src": "https://cdn.colonist.io/dist/assets/card_lumber.cf22f8083cf89c2a29e7.svg" },
+    { "enum": "3", "src": "https://cdn.colonist.io/dist/assets/card_wool.17a6dea8d559949f0ccc.svg" },
+    { "enum": "4", "src": "https://cdn.colonist.io/dist/assets/card_grain.09c9d82146a64bce69b5.svg" },
+    { "enum": "4", "src": "https://cdn.colonist.io/dist/assets/card_grain.09c9d82146a64bce69b5.svg" },
+    { "enum": "4", "src": "https://cdn.colonist.io/dist/assets/card_grain.09c9d82146a64bce69b5.svg" },
+    { "enum": "12", "src": "https://cdn.colonist.io/dist/assets/card_vp.672597308e3a8f1100ae.svg" },
+    { "enum": "12", "src": "https://cdn.colonist.io/dist/assets/card_vp.672597308e3a8f1100ae.svg" }
+  ]
+}

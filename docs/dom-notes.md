@@ -32,6 +32,22 @@ cross-checks failing live.
   `[data-resource-card]` anchor, and — trap — renders the count badge with
   the same background color on every row, so badge color must never be used
   for identity.
+- **Your own hand lives in `#player-card-inventory`** — an unhashed id, like
+  `#bank-container`, and one of the few stable anchors on the page. It holds
+  your resource *and* development cards, which is the only place a dev card's
+  identity is ever exposed: the log says `P bought` even when P is you.
+- The hand renders **one element per physical card**, unlike the bank, which
+  renders a stack of three and puts the true count in a badge. The badge in
+  the hand is the card's 1-based position in its stack, not a count — so the
+  reader counts elements and cross-checks the total against the sidebar's
+  `[data-development-card]` badge rather than trusting either alone.
+- Hand cards carry **both** `data-card-enum` and their art, and the reader
+  requires the two to agree before it will believe a card. Enum values are
+  pinned from colonist's own bundle (`ui-game.js`): `Lumber=1 … Ore=5`,
+  `Knight=11, VictoryPoint=12, Monopoly=13, RoadBuilding=14, YearOfPlenty=15`
+  — note the same bundle has an unrelated `Knight=6` in a different enum, so
+  the enum alone is not a safe key. Cards also animate in (`animateIn-*`), so
+  a single read can catch a hand mid-transition.
 - In bot games the bank shows per-resource count badges (`[data-card-enum]`);
   real games don't. The tracker's bank is fully deterministic, so the badges
   serve as a free ground-truth cross-check while testing — they caught the
