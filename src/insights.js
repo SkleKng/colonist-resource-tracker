@@ -48,6 +48,27 @@
       this.pos = new Map();
       this.worlds = new Map([['', 1]]);
       this.played = { knight: 0, vp: 0, monopoly: 0, yop: 0, roadbuilding: 0 };
+      // Every derived query below is a full pass over the world set, and the
+      // HUD re-renders far more often than the belief actually changes (a
+      // panel tick, a mouse drag, an opponent's roll). Memoize against a
+      // version stamp bumped by every mutation, so repeated renders are free.
+      // This matters: the world set is small in ordinary play (peak ~1k over
+      // the captured games) but a deck bought out and never played reaches
+      // six figures, where a single uncached pass costs hundreds of ms.
+      this._version = 0;
+      this._memo = new Map();
+    }
+
+    _touch() {
+      this._version++;
+      this._memo.clear();
+    }
+
+    _cached(key, compute) {
+      if (this._memo.has(key)) return this._memo.get(key);
+      const value = compute();
+      this._memo.set(key, value);
+      return value;
     }
 
     ensurePlayer(color) {
@@ -57,6 +78,7 @@
       const next = new Map();
       for (const [k, m] of this.worlds) next.set(k === '' ? '0,0,0,0,0' : k + ',0,0,0,0,0', m);
       this.worlds = next;
+      this._touch();
     }
 
     _decode(k) {
@@ -77,6 +99,7 @@
       for (const m of next.values()) total += m;
       for (const [k, m] of next) next.set(k, m / total);
       this.worlds = next;
+      this._touch();
     }
 
     // remaining deck composition in a given world
@@ -120,11 +143,16 @@
           return [[a, m]];
         });
         this.played[type] += 1; // public, after the prune
+        this._touch(); // _remaining() reads played, so derived stats are stale
       }
     }
 
     // { unknown: n, vpMean, pVpAtLeast: [P(>=0), P(>=1), ...], pKnight }
     handStats(color) {
+      return this._cached('hand:' + color, () => this._handStats(color));
+    }
+
+    _handStats(color) {
       const pi = this.pos.get(color);
       if (pi === undefined) return { unknown: 0, vpMean: 0, pVpAtLeast: [1], pKnight: 0 };
       let unknown = 0;
@@ -149,6 +177,23 @@
         pVpAtLeast.push(mass);
       }
       return { unknown, vpMean, pVpAtLeast, pKnight };
+    }
+
+    // How many unrevealed dev cards a player holds. This is deterministic —
+    // buys minus plays, identical in every world — so read it off one world
+    // instead of summing over all of them. That matters because it is the
+    // cross-check gating the hand read, and the hand read is what collapses a
+    // large world set: paying O(worlds) to decide whether to shrink worlds
+    // would be exactly backwards.
+    unknownCount(color) {
+      const pi = this.pos.get(color);
+      if (pi === undefined) return 0;
+      const first = this.worlds.keys().next().value;
+      if (!first) return 0;
+      const arr = this._decode(first);
+      let u = 0;
+      for (let d = 0; d < D; d++) u += arr[pi * D + d];
+      return u;
     }
 
     // --- conditioning on cards you can actually see -------------------------
@@ -210,6 +255,10 @@
     // The number of cards left is world-invariant — every world has seen the
     // same buys — so `remaining` is a plain count, not a distribution.
     deckStats() {
+      return this._cached('deck', () => this._deckStats());
+    }
+
+    _deckStats() {
       const byType = {};
       const expected = {};
       for (const t of DEV_TYPES) {
@@ -236,6 +285,10 @@
     // to fish for the win?" number, and unlike byType it is genuinely a
     // multi-draw joint, so it does not reduce to the single-draw marginal.
     pDrawContains(type, k) {
+      return this._cached('draw:' + type + ':' + k, () => this._pDrawContains(type, k));
+    }
+
+    _pDrawContains(type, k) {
       const di = DEV_TYPES.indexOf(type);
       if (di < 0) throw new DevContradiction('unknown dev card type: ' + type);
       if (!(k > 0)) return 0;

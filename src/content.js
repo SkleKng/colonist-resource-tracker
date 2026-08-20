@@ -160,12 +160,9 @@
     }
     if (status.stalledAt != null || !ingestor || !ingestor.isDrained()) return;
 
-    let expected;
-    try {
-      expected = devBelief.handStats(parser.selfColor).unknown;
-    } catch (e) {
-      return;
-    }
+    // O(1), deliberately: this gate decides whether to apply the constraint
+    // that shrinks the world set, so it must not cost a pass over it.
+    const expected = devBelief.unknownCount(parser.selfColor);
     if (expected !== read.devTotal) return; // log/DOM skew; retry next tick
     if (expected === 0 && !selfHand) return; // nothing held, nothing to learn
 
@@ -206,16 +203,28 @@
     }
   }
 
+  // Dev-card stats are a full pass over the dev world set. That set stays
+  // small in ordinary play (peak ~1.1k across the captured games) but a deck
+  // bought out and barely played can reach six figures, where a single pass
+  // costs over a second — enough to hitch the tab. Past this point the dev
+  // numbers go quiet instead of blocking the page. Resource tracking, which
+  // is the actual instrument, never depends on any of this. Reading your own
+  // hand is the thing that collapses the set, so it is never gated.
+  const DEV_STATS_WORLD_LIMIT = 15000;
+  function devStatsAffordable() {
+    return !devDisabled && devBelief.worlds.size <= DEV_STATS_WORLD_LIMIT;
+  }
+
   // Derived predicates per player — each is one mass-sum over the exact
   // world set, so this is cheap even at the measured p99 world counts.
   function computeInsights() {
     const out = {};
     for (const color of belief.order) {
-      const dev = devDisabled ? null : devBelief.handStats(color);
+      const dev = devStatsAffordable() ? devBelief.handStats(color) : null;
       out[color] = {
         vpPub: vpTracker.publicVP(color),
         vpHiddenE: dev ? dev.vpMean : null,
-        devUnknown: dev ? dev.unknown : 0,
+        devUnknown: devDisabled ? 0 : devBelief.unknownCount(color),
         pKnight: dev ? dev.pKnight : null,
         afford: {
           road: belief.pAfford(color, COSTS.road),
@@ -262,7 +271,7 @@
   // is the answer for every future draw, so it needs no "which draw" input;
   // the multi-draw numbers are genuine joints and do need one.
   function deckSnapshot() {
-    if (devDisabled) return null;
+    if (!devStatsAffordable()) return null;
     try {
       const d = devBelief.deckStats();
       return {
@@ -278,12 +287,7 @@
 
   function selfDevSnapshot() {
     if (devDisabled || !parser.selfColor) return null;
-    let unknown;
-    try {
-      unknown = devBelief.handStats(parser.selfColor).unknown;
-    } catch (e) {
-      return null;
-    }
+    const unknown = devBelief.unknownCount(parser.selfColor);
     return {
       unknown,
       declared: selfDev.snapshot(),
@@ -509,12 +513,7 @@
     // to exact on the first click, since clicking means you just looked.
     onCycleSelfDev: (type) => {
       if (devDisabled || !parser.selfColor) return;
-      let unknown = 0;
-      try {
-        unknown = devBelief.handStats(parser.selfColor).unknown;
-      } catch (e) {
-        return;
-      }
+      const unknown = devBelief.unknownCount(parser.selfColor);
       const prev = selfDev.snapshot();
       selfDev.cycle(type, unknown);
       const err = applySelfDev();

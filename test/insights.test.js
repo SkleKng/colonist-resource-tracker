@@ -391,3 +391,79 @@ test('declaration: isLiveAt gates a replay to entries at or after the claim', ()
   d.clear();
   assert.strictEqual(d.isLiveAt(11), false);
 });
+
+test('derived stats are memoized but never stale', () => {
+  // The cache exists because the HUD re-renders far more often than the
+  // belief changes. A stale cache would be wrong-but-confident, so replay a
+  // real game and check the memoized answer against a fresh computation at
+  // EVERY step — buys, plays (which also move `played`, feeding _remaining),
+  // and conditioning on a hand all have to invalidate.
+  const { entries } = loadFixture(path.resolve(__dirname, 'fixtures/game1-bots.json'));
+  const parser = new Parser({ selfColor: '#cf6b2e' });
+  const d = new DevBelief();
+  let checked = 0;
+  for (const e of entries) {
+    const ev = parser.parse(e);
+    d.apply(ev);
+    // read through the cache first, then recompute from scratch
+    const cachedDeck = d.deckStats();
+    const freshDeck = d._deckStats();
+    assert.deepStrictEqual(cachedDeck, freshDeck, 'deckStats stale at entry ' + e.index);
+    assert.ok(
+      Math.abs(d.pDrawContains('vp', 2) - d._pDrawContains('vp', 2)) < 1e-12,
+      'pDrawContains stale at entry ' + e.index
+    );
+    for (const color of d.order) {
+      assert.deepStrictEqual(
+        d.handStats(color), d._handStats(color),
+        'handStats stale for ' + color + ' at entry ' + e.index
+      );
+    }
+    checked++;
+  }
+  assert.ok(checked > 200, 'should have walked the whole game');
+});
+
+test('conditioning on a hand invalidates the cache', () => {
+  const d = new DevBelief();
+  d.apply({ type: 'buyDev', player: A });
+  d.apply({ type: 'buyDev', player: B });
+  const before = d.deckStats().byType.vp;
+  d.handStats(B); // warm the cache for B too
+  d.constrainHolding(A, { vp: { eq: 1 } });
+  assert.deepStrictEqual(d.deckStats(), d._deckStats());
+  assert.deepStrictEqual(d.handStats(B), d._handStats(B));
+  assert.ok(d.deckStats().byType.vp !== before, 'the answer must actually move');
+  assert.ok(Math.abs(d.handStats(B).vpMean - 4 / 24) < 1e-12);
+});
+
+test('a play invalidates the cache through `played`, not just the world set', () => {
+  // devUsed prunes worlds AND increments played[], which _remaining() reads.
+  // Missing the second half would leave deck odds a card behind reality.
+  const d = new DevBelief();
+  d.apply({ type: 'buyDev', player: A });
+  assert.ok(Math.abs(d.deckStats().byType.knight - 14 / 25) < 1e-12);
+  d.apply({ type: 'devUsed', player: A, card: 'Knight' });
+  assert.deepStrictEqual(d.deckStats(), d._deckStats());
+  assert.ok(Math.abs(d.deckStats().byType.knight - 13 / 24) < 1e-12,
+    'a revealed Knight must leave the deck');
+});
+
+test('unknownCount is O(1) and agrees with the full pass', () => {
+  // It gates the hand read, which is what collapses a large world set, so it
+  // must not cost a pass over that set — and it must still be right.
+  const { entries } = loadFixture(path.resolve(__dirname, 'fixtures/game1-bots.json'));
+  const parser = new Parser({ selfColor: '#cf6b2e' });
+  const d = new DevBelief();
+  for (const e of entries) {
+    d.apply(parser.parse(e));
+    for (const color of d.order) {
+      assert.strictEqual(
+        d.unknownCount(color), d.handStats(color).unknown,
+        'unknownCount disagreed for ' + color + ' at entry ' + e.index
+      );
+    }
+  }
+  assert.strictEqual(d.unknownCount('#nosuchplayer'), 0);
+  assert.strictEqual(new DevBelief().unknownCount('#a'), 0, 'pre-game');
+});
