@@ -6,13 +6,15 @@
   if (window.__crtLoaded) return;
   window.__crtLoaded = true;
 
-  const { Parser, Belief, Ingestor, findScroller, Overlay, findPanel, readPanel, mapRowsToColors, readBankCounts, DevBelief, VPTracker, SelfDevDeclaration, COSTS } = window.CRT;
+  const { Parser, Belief, Ingestor, findScroller, Overlay, findPanel, readPanel, mapRowsToColors, readBankCounts, readHandInventory, DevBelief, VPTracker, SelfDevDeclaration, DEV_TYPES, COSTS } = window.CRT;
   const TAG = '[colonist-tracker]';
 
   let parser, belief, ingestor, overlay;
   let devBelief, vpTracker, devDisabled;
-  let selfDev; // SelfDevDeclaration — the dev cards you told us you hold
+  let selfDev; // SelfDevDeclaration — manual fallback, if the hand can't be read
   let selfDevNote; // one-line UI complaint when a declaration was rejected
+  let selfHand; // { dev, total } last accepted read of your own hand, or null
+  let selfHandState; // { lastSig, stable, warned }
   let roster; // color -> name
   let status; // { stalledAt, stallKind, recovering, error, diverged }
   let panelState; // { lastSig, stable, strikes, lastBankWarn, lastBankRead, bankStable }
@@ -29,6 +31,8 @@
     devDisabled = false;
     selfDev = new SelfDevDeclaration();
     selfDevNote = null;
+    selfHand = null;
+    selfHandState = { lastSig: null, stable: 0, warned: null };
     seenRoll = false;
     lastRoadBuilding = null;
     ingestor = null;
@@ -68,6 +72,8 @@
     // replayed buys and plays would be counted against it a second time.
     selfDevNote = null;
     selfDev.rewind();
+    selfHand = null;
+    selfHandState = { lastSig: null, stable: 0, warned: null };
     seenRoll = false;
     lastRoadBuilding = null;
     status = { stalledAt: null, stallKind: null, recovering: false, error: null, diverged: false };
@@ -110,6 +116,79 @@
     console.warn(TAG, 'declared dev cards contradict the log — dropping them:', err);
     selfDev.clear();
     selfDevNote = 'your card claim no longer matches the log — re-enter it';
+  }
+
+  // Read your hand off the page and condition on it. This is the automatic
+  // path and it needs nothing from you; the manual declaration above only
+  // comes out when this can't find the inventory.
+  //
+  // Guards, because a wrong constraint is worse than none at all:
+  //   - the read must come back identical twice running (cards animate in)
+  //   - every card must be identified by BOTH its art and its enum
+  //   - the log must be fully applied (drained, not stalled)
+  //   - the count on screen must equal the count the belief thinks you hold;
+  //     if they disagree the log and the DOM are simply a beat apart, so skip
+  //     and try again next tick rather than force it
+  //
+  // No staleness bookkeeping is needed here, unlike a typed-in claim: the DOM
+  // is re-read every tick, so it cannot describe a hand you no longer have.
+  function handTick() {
+    if (devDisabled || !parser.selfColor) return;
+    const read = readHandInventory();
+    if (!read) {
+      selfHand = null; // not in a game, or the anchor moved — manual takes over
+      return;
+    }
+    const sig = JSON.stringify(read.dev) + '|' + read.unidentified;
+    if (sig !== selfHandState.lastSig) {
+      selfHandState.lastSig = sig;
+      selfHandState.stable = 0;
+      return;
+    }
+    if (++selfHandState.stable < 2) return;
+
+    if (read.unidentified > 0) {
+      // A card we can't name means colonist changed its art or its enum.
+      // Refuse the whole read rather than condition on a partial hand.
+      if (selfHandState.warned !== sig) {
+        selfHandState.warned = sig;
+        console.warn(TAG, read.unidentified, 'unidentifiable card(s) in your hand —',
+          'colonist may have changed card art or enums; not reading your dev cards');
+      }
+      selfHand = null;
+      return;
+    }
+    if (status.stalledAt != null || !ingestor || !ingestor.isDrained()) return;
+
+    let expected;
+    try {
+      expected = devBelief.handStats(parser.selfColor).unknown;
+    } catch (e) {
+      return;
+    }
+    if (expected !== read.devTotal) return; // log/DOM skew; retry next tick
+    if (expected === 0 && !selfHand) return; // nothing held, nothing to learn
+
+    // A complete observation: pin every type, zeros included.
+    const constraints = {};
+    for (const t of DEV_TYPES) constraints[t] = { eq: read.dev[t] || 0 };
+    try {
+      const before = devBelief.worlds.size;
+      devBelief.constrainHolding(parser.selfColor, constraints);
+      selfHand = { dev: read.dev, total: read.devTotal };
+      if (devBelief.worlds.size < before) {
+        console.log(TAG, 'your hand pruned dev worlds', before, '->', devBelief.worlds.size);
+        render();
+      }
+    } catch (e) {
+      // Should be unreachable given the count cross-check above; if it fires,
+      // the mapping is wrong and saying so is worth more than limping on.
+      if (selfHandState.warned !== sig) {
+        selfHandState.warned = sig;
+        console.warn(TAG, 'your hand contradicts the log-derived dev belief:', e.message);
+      }
+      selfHand = null;
+    }
   }
 
   // Condition the dev belief on the declaration. Returns an error message
@@ -205,7 +284,14 @@
     } catch (e) {
       return null;
     }
-    return { unknown, declared: selfDev.snapshot(), note: selfDevNote };
+    return {
+      unknown,
+      declared: selfDev.snapshot(),
+      note: selfDevNote,
+      // When the hand reads cleanly this is the whole answer and the manual
+      // controls stay out of the way.
+      auto: selfHand ? { dev: selfHand.dev, total: selfHand.total } : null,
+    };
   }
 
   function render() {
@@ -333,6 +419,10 @@
         }
       }
     }
+
+    // Your own dev cards, straight off the page. Runs before the checks below
+    // because it only needs your seat, not a populated belief.
+    handTick();
 
     // Bank cross-check — bot games only (real games show no bank badges).
     // Our bank is fully deterministic, so a STABLE mismatch means a parse

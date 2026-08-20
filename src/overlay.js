@@ -365,14 +365,26 @@
           ? '<div class="sect"><div class="sect-h">Next dev card <span class="sub">deck empty</span></div></div>'
           : '';
 
-      // Your own hand is an observation, not a hidden variable — but only you
-      // can see it, so this is where you hand it over.
+      // Your own hand is an observation, not a hidden variable. Normally it is
+      // read straight off the page and simply shown; the clickable fallback
+      // only appears if the inventory can't be read (a colonist redeploy).
       const sd = state.selfDev;
-      const myDevSection = showDev && sd && (sd.unknown > 0 || sd.note)
+      const auto = sd && sd.auto;
+      const myDevSection = showDev && sd && (auto || sd.unknown > 0 || sd.note)
         ? `<div class="sect">
             <div class="sect-h">Your dev cards
-              <span class="sub">${sd.unknown} unplayed</span></div>
+              <span class="sub">${auto ? 'read from your hand' : sd.unknown + ' unplayed'}</span></div>
             <div class="devrow">${DEV_ORDER.map((t) => {
+              if (auto) {
+                const n = auto.dev[t] || 0;
+                const tip = n
+                  ? `You are holding ${n} ${DEV_FULL[t]}${n === 1 ? '' : ' cards'}, read from your hand. The tracker treats this as proof: it pins your own row and takes those cards out of the deck everyone else is drawing from.`
+                  : `You are holding no ${DEV_FULL[t]} cards. Proving a card is absent is worth as much as proving one is there — it leaves that many more in the deck.`;
+                return `<div class="devcell${n ? '' : ' gone'}" data-tip="${esc(tip)}">
+                    <span class="dn${n ? ' ex' : ''}">${n}</span>
+                    <span class="dl">${DEV_TEXT[t]}</span>
+                  </div>`;
+              }
               const d = sd.declared[t];
               const cls = !d ? 'un' : d.exact ? 'ex' : 'lb';
               const txt = !d ? '?' : d.exact ? String(d.n) : '≥' + d.n;

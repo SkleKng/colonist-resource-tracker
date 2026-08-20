@@ -125,7 +125,93 @@
     return Object.keys(counts).length ? counts : null;
   }
 
-  const api = { COLOR_HEX, colorNameFromClasses, normName, stripTag, findPanel, readPanel, mapRowsToColors, readBankCounts };
+  // --- your own hand (#player-card-inventory) -----------------------------
+  //
+  // The log never names a drawn development card to anyone, yours included
+  // ("P bought" is the whole line). But the game renders YOUR hand face up to
+  // you, which makes your dev cards an observation the belief can condition
+  // on. This is the reader for that.
+  //
+  // Anchors verified against test/fixtures/hand-inventory.html, captured live:
+  //   inventory root  #player-card-inventory   (unhashed id, like #bank-container)
+  //   one card        [data-card-enum] + a card_*.svg image
+  //   count           one element per physical card
+  //
+  // Two independent channels identify a card: the img basename (the repo's
+  // rule — never alt text, which is localized) and data-card-enum. They must
+  // AGREE or the card is counted as unidentified and the caller distrusts the
+  // whole read. A colonist deploy that changes either one fails loudly here
+  // instead of silently mislabelling somebody's Victory Point.
+  //
+  // Enum values cross-checked against colonist's own bundle (ui-game.js):
+  //   e[e.Lumber=1] e[e.Brick=2] e[e.Wool=3] e[e.Grain=4] e[e.Ore=5]
+  //   e[e.Knight=11] e[e.VictoryPoint=12] e[e.Monopoly=13]
+  //   e[e.RoadBuilding=14] e[e.YearOfPlenty=15]
+  // (the bundle also has an unrelated Knight=6 in a different enum — this map
+  // is scoped to card enums, and the image has to agree anyway)
+  const HAND_CARD_ENUM = {
+    1: 'lumber', 2: 'brick', 3: 'wool', 4: 'grain', 5: 'ore',
+    11: 'knight', 12: 'vp', 13: 'monopoly', 14: 'roadbuilding', 15: 'yop',
+  };
+  const HAND_CARD_IMG = {
+    card_lumber: 'lumber', card_brick: 'brick', card_wool: 'wool',
+    card_grain: 'grain', card_ore: 'ore',
+    card_knight: 'knight', card_vp: 'vp', card_monopoly: 'monopoly',
+    card_roadbuilding: 'roadbuilding', card_yearofplenty: 'yop',
+  };
+  const DEV_KINDS = { knight: 1, vp: 1, monopoly: 1, roadbuilding: 1, yop: 1 };
+
+  // '.../card_wool.a1b2c3.svg' -> 'card_wool'. Mirrors ingest.js's imgBase;
+  // kept local so panel.js stays dependency-free, and pinned to agree by test.
+  function imgBase(src) {
+    return (src || '').split('/').pop().split('?')[0].split('.')[0];
+  }
+
+  // Pure half of the reader, so the identification rules can be tested
+  // against the captured markup without a DOM.
+  // cards: [{ enum: string|number, src: string }]
+  // -> { dev, devTotal, resources, resTotal, unidentified }
+  function tallyHandCards(cards) {
+    const dev = {};
+    const resources = {};
+    let unidentified = 0;
+    let devTotal = 0;
+    let resTotal = 0;
+    for (const c of cards) {
+      const byImg = HAND_CARD_IMG[imgBase(c.src)];
+      const byEnum = HAND_CARD_ENUM[c.enum];
+      if (!byImg || byImg !== byEnum) {
+        unidentified++;
+        continue;
+      }
+      if (DEV_KINDS[byImg]) {
+        dev[byImg] = (dev[byImg] || 0) + 1;
+        devTotal++;
+      } else {
+        resources[byImg] = (resources[byImg] || 0) + 1;
+        resTotal++;
+      }
+    }
+    return { dev, devTotal, resources, resTotal, unidentified };
+  }
+
+  // -> tallyHandCards(...) for your own hand, or null if the inventory isn't
+  // on the page (not in a game, or the anchor moved).
+  function readHandInventory(root) {
+    const inv = (root || document).querySelector('#player-card-inventory');
+    if (!inv) return null;
+    const cards = [];
+    for (const el of inv.querySelectorAll('[data-card-enum]')) {
+      const img = el.querySelector('img[src*="card_"]');
+      cards.push({
+        enum: el.getAttribute('data-card-enum'),
+        src: img ? img.getAttribute('src') : '',
+      });
+    }
+    return tallyHandCards(cards);
+  }
+
+  const api = { COLOR_HEX, colorNameFromClasses, normName, stripTag, findPanel, readPanel, mapRowsToColors, readBankCounts, readHandInventory, tallyHandCards, imgBase, HAND_CARD_ENUM, HAND_CARD_IMG };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.CRT = Object.assign(global.CRT || {}, api);
 })(typeof globalThis !== 'undefined' ? globalThis : window);

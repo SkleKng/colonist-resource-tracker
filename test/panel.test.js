@@ -112,3 +112,111 @@ test('bank container (bot games) cannot collide with the player-row selectors', 
   const counts = badged.match(/class="count-[^"]*">(\d+)</g) || [];
   assert.strictEqual(counts.length, 6); // 5 resources + dev deck
 });
+
+// --- your own hand: #player-card-inventory --------------------------------
+
+const {
+  readHandInventory, tallyHandCards, imgBase: panelImgBase,
+  HAND_CARD_ENUM, HAND_CARD_IMG,
+} = require('../src/panel.js');
+const { imgBase: ingestImgBase } = require('../src/ingest.js');
+
+const HAND_HTML = fs.readFileSync(
+  path.resolve(__dirname, 'fixtures/hand-inventory.html'), 'utf8'
+);
+
+// Pull (enum, src) pairs out of the captured markup the same way the DOM read
+// does, so the tally tests run against real bytes rather than a hand-written
+// idea of what colonist emits.
+function cardsFromFixture(html) {
+  const cards = [];
+  const re = /data-card-enum="(\d+)"[\s\S]*?<img[^>]*src="([^"]+)"/g;
+  let m;
+  while ((m = re.exec(html))) cards.push({ enum: m[1], src: m[2] });
+  return cards;
+}
+
+test('selector contract: the captured hand inventory has every anchor we rely on', () => {
+  assert.match(HAND_HTML, /id="player-card-inventory"/, 'unhashed inventory id');
+  assert.match(HAND_HTML, /data-card-enum="\d+"/, 'per-card enum');
+  assert.match(HAND_HTML, /src="[^"]*card_[a-z]+\.[0-9a-f]+\.svg"/, 'per-card art');
+});
+
+test('hand inventory: the capture reads as 3 Knights and 2 Road Building', () => {
+  // Ground truth from the capture: the sidebar showed this player holding 5
+  // development cards, and the hand rendered exactly those 5.
+  const cards = cardsFromFixture(HAND_HTML);
+  assert.strictEqual(cards.length, 5, 'one element per physical card');
+  const t = tallyHandCards(cards);
+  assert.deepStrictEqual(t.dev, { knight: 3, roadbuilding: 2 });
+  assert.strictEqual(t.devTotal, 5);
+  assert.strictEqual(t.resTotal, 0);
+  assert.strictEqual(t.unidentified, 0);
+});
+
+test('hand inventory: resources and dev cards land in separate buckets', () => {
+  const t = tallyHandCards([
+    { enum: '1', src: 'https://cdn/assets/card_lumber.aaaaaa.svg' },
+    { enum: '1', src: 'https://cdn/assets/card_lumber.aaaaaa.svg' },
+    { enum: '5', src: 'https://cdn/assets/card_ore.bbbbbb.svg' },
+    { enum: '12', src: 'https://cdn/assets/card_vp.cccccc.svg' },
+    { enum: '13', src: 'https://cdn/assets/card_monopoly.dddddd.svg' },
+    { enum: '15', src: 'https://cdn/assets/card_yearofplenty.eeeeee.svg' },
+  ]);
+  assert.deepStrictEqual(t.resources, { lumber: 2, ore: 1 });
+  assert.deepStrictEqual(t.dev, { vp: 1, monopoly: 1, yop: 1 });
+  assert.strictEqual(t.devTotal, 3);
+  assert.strictEqual(t.resTotal, 3);
+  assert.strictEqual(t.unidentified, 0);
+});
+
+test('hand inventory: the two identification channels must agree', () => {
+  // A deploy that renumbers an enum, or swaps art, must fail loudly rather
+  // than quietly relabel someone's Victory Point as a Knight.
+  const t = tallyHandCards([
+    { enum: '11', src: 'https://cdn/assets/card_vp.cccccc.svg' }, // enum says Knight, art says VP
+    { enum: '99', src: 'https://cdn/assets/card_knight.aaaaaa.svg' }, // unknown enum
+    { enum: '11', src: 'https://cdn/assets/card_somethingnew.ffffff.svg' }, // unknown art
+    { enum: '11', src: '' }, // image missing entirely (torn render)
+  ]);
+  assert.strictEqual(t.unidentified, 4);
+  assert.strictEqual(t.devTotal, 0);
+  assert.deepStrictEqual(t.dev, {});
+});
+
+test('hand inventory: every dev type in the deck is identifiable', () => {
+  // If a type were missing from either table it could never be conditioned
+  // on, which is exactly the bug that would make hidden VP unreadable.
+  for (const type of ['knight', 'vp', 'monopoly', 'roadbuilding', 'yop']) {
+    assert.ok(
+      Object.values(HAND_CARD_ENUM).includes(type),
+      type + ' missing from the enum table'
+    );
+    assert.ok(
+      Object.values(HAND_CARD_IMG).includes(type),
+      type + ' missing from the art table'
+    );
+  }
+  // and the two tables must describe the same universe of cards
+  assert.deepStrictEqual(
+    Object.values(HAND_CARD_ENUM).sort(),
+    Object.values(HAND_CARD_IMG).sort()
+  );
+});
+
+test('panel and ingest agree on how an image basename is derived', () => {
+  // The rule is duplicated so panel.js stays dependency-free; pin it so the
+  // two copies cannot drift apart.
+  for (const src of [
+    'https://cdn.colonist.io/dist/assets/card_knight.a58573f2154fa93a6319.svg',
+    '/dist/assets/card_vp.672597308e3a8f1100ae.svg',
+    'card_wool.17a6dea8d559949f0ccc.svg?v=2',
+    '',
+  ]) {
+    assert.strictEqual(panelImgBase(src), ingestImgBase(src), 'differs for ' + src);
+  }
+});
+
+test('readHandInventory returns null when there is no inventory on the page', () => {
+  assert.strictEqual(readHandInventory({ querySelector: () => null }), null);
+});

@@ -148,3 +148,30 @@ test('overlay: nothing to declare once you hold no dev cards', () => {
   }), 'insights');
   assert.doesNotMatch(html, /Your dev cards/);
 });
+
+test('overlay: a read hand is shown, not asked for', () => {
+  // The normal case: the inventory read cleanly, so there is nothing to click.
+  const html = renderHtml(baseState({
+    selfDev: {
+      unknown: 5,
+      declared: {},
+      note: null,
+      auto: { dev: { knight: 3, roadbuilding: 2 }, total: 5 },
+    },
+  }), 'insights');
+  assert.match(html, /read from your hand/);
+  assert.match(html, /class="dn ex">3</, 'knight count read from the page');
+  assert.match(html, /class="dn ex">2</, 'road building count read from the page');
+  assert.match(html, /class="dn">0</, 'a proven zero still renders');
+  assert.doesNotMatch(html, /data-dev=/, 'no manual controls when the hand is readable');
+  assert.doesNotMatch(html, /undefined/);
+});
+
+test('overlay: manual controls return only when the hand cannot be read', () => {
+  const html = renderHtml(baseState({
+    selfDev: { unknown: 2, declared: { vp: { n: 1, exact: true } }, note: null, auto: null },
+  }), 'insights');
+  assert.match(html, /data-dev="vp"/);
+  assert.match(html, /2 unplayed/);
+  assert.doesNotMatch(html, /read from your hand/);
+});

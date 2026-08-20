@@ -64,15 +64,28 @@ rule); worlds then die to hard constraints:
 
 One channel is not in the log at all: **your own dev cards**. Colonist never
 names a drawn card to anyone — `P bought` is the entire line, even when P is
-you — so the tracker treats every purchase as a branch over the deck, yours
-included. But you can *see* your hand, so you can tell it. That is an
-observation rather than a guess, and it prunes worlds outright: your own row
-becomes exact, and because the deck is a shared pool, so does everyone
-else's estimate. Declaring one Victory Point takes a VP out of the 25 cards
-your opponents are drawing from. Claims are kept honest against the log
-rather than trusted forever — playing a card decrements the count (still
-exact), while drawing an unseen one weakens every exact count to a lower
-bound, since a hand can only have grown.
+you — so a purchase is a branch over the deck for every player, including
+the one who can see what they drew. But the game renders your hand face up
+to you, and that hand is in the DOM (`#player-card-inventory`), so the
+tracker reads it. Nothing is typed in.
+
+Your dev cards are therefore an observation, not a hidden variable, and they
+prune worlds outright. Your own row goes exact — and because the deck is a
+shared pool, so does everyone else's: holding one Victory Point takes a VP
+out of the 25 cards your opponents are drawing from, which sharpens their
+hidden-VP estimates and the draw odds below. Proving a card *absent* pays
+just as well as proving one present.
+
+A wrong constraint is worse than no constraint, so the read has to survive
+four checks before it is believed: it must come back identical twice (cards
+animate in), every card must be identified by its art *and* its
+`data-card-enum` independently, the log must be fully applied, and the
+number of cards on screen must equal the number the belief thinks you hold.
+Any disagreement means the DOM and the log are a beat apart, and the read is
+skipped rather than forced. If colonist ever renames the art or renumbers
+the enum, the reader refuses the hand and says so instead of relabelling
+your Victory Point as a Knight; a click-to-declare fallback appears in its
+place.
 
 Colliding worlds merge by summing mass, so steal-order permutations
 collapse. Player *choices* (what they didn't build, what they ask for) have
@@ -117,9 +130,9 @@ next one; a useful invariant falls out, which is that the odds sit at the
 deck's opening ratios no matter how many cards have been bought, and move
 only when something is actually revealed. Multi-draw questions are genuine
 joints and get computed as such — "a VP within your next 2 buys" is
-hypergeometric per world, not a repeated coin flip. Alongside it is where
-you hand over your own cards: click a type to declare how many you hold, and
-watch the rest of the table sharpen.
+hypergeometric per world, not a repeated coin flip. Alongside it, your own
+dev cards are listed as read from your hand — the input to all of the above,
+and the reason your rivals' numbers are sharper than the log alone allows.
 
 Install: `chrome://extensions` → Developer mode → **Load unpacked** → this
 directory → open a colonist.io game.
