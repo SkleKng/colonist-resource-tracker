@@ -90,6 +90,8 @@
     .u .n { font-weight: 550; color: #d9cfb4; }
     .rng { display: block; font-size: 8.5px; color: #97907e; }
     .pct { font-size: 11px; color: #d9cfb4; }
+    /* the unit sits smaller and quieter than the number it belongs to */
+    .pu { font-size: 0.72em; color: #97907e; margin-left: 0.5px; }
     th.lbl { font-size: 9px; letter-spacing: 0.05em; color: #97907e; text-transform: uppercase; }
     td.vp { font-weight: 650; font-size: 12px; }
     td.vp .hid { font-weight: 400; font-size: 10px; color: #97907e; }
@@ -189,7 +191,7 @@
     const tint = 0.04 + 0.2 * p;
     return `<td data-tip="${esc(tip)}: ${(100 * p).toFixed(0)}%">
       <span class="u" style="background: rgba(217, 163, 68, ${tint.toFixed(3)})">
-        <span class="pct">${(100 * p).toFixed(0)}</span>
+        <span class="pct">${(100 * p).toFixed(0)}<span class="pu">%</span></span>
       </span></td>`;
   }
 
@@ -353,7 +355,7 @@
               const tip = `${(100 * p).toFixed(1)}% chance the next card off the deck is a ${
                 DEV_FULL[t]}. Draws are exchangeable, so this is the chance for any future draw, not just the next one.`;
               return `<div class="devcell${p < 0.005 ? ' gone' : ''}" data-tip="${esc(tip)}">
-                  <span class="dn">${(100 * p).toFixed(0)}</span>
+                  <span class="dn">${(100 * p).toFixed(0)}<span class="pu">%</span></span>
                   <span class="dl">${DEV_TEXT[t]}</span>
                 </div>`;
             }).join('')}</div>

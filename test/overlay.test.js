@@ -93,7 +93,7 @@ test('overlay: insights view renders deck odds and your declared cards', () => {
   assert.match(html, /Next dev card/);
   assert.match(html, /20 left/);
   assert.match(html, /Knight/);
-  assert.match(html, />60</, 'knight odds should render as a whole percent');
+  assert.match(html, /60<span class="pu">%<\/span>/, 'deck odds carry a unit');
   assert.match(html, /a VP in your next 2 buys/);
   assert.match(html, /Your dev cards/);
   assert.match(html, /data-dev="vp"/, 'every dev type needs a clickable cell');
@@ -184,4 +184,23 @@ test('overlay: the diagnostics button is always present and confirms', () => {
 
   const withNote = renderHtml(baseState({ diagNote: 'diagnostics copied' }));
   assert.match(withNote, /diagnostics copied/);
+});
+
+test('overlay: percentages carry a unit, counts never do', () => {
+  // Two different kinds of number share the same cell styling. Probabilities
+  // and deck odds are percentages; card counts and victory points are not.
+  // Putting a % on a card count would be a straightforwardly false readout.
+  const html = renderHtml(baseState({
+    selfDev: { unknown: 5, declared: {}, note: null, auto: { dev: { knight: 3 }, total: 3 } },
+  }), 'insights');
+
+  assert.match(html, /60<span class="pu">%<\/span>/, 'deck odds are a percentage');
+  assert.match(html, /class="pct">\d+<span class="pu">%<\/span>/, 'afford cells are percentages');
+  // your own hand: a count of cards, not a rate
+  assert.match(html, /class="dn ex">3<\/span>/, 'a card count must not be given a unit');
+  assert.doesNotMatch(html, /class="dn ex">\d+<span class="pu">/, 'no % on held cards');
+
+  // victory points are points
+  const res = renderHtml(baseState(), 'insights');
+  assert.match(res, /class="vp"[^>]*>3/, 'VP is a score, not a percentage');
 });
